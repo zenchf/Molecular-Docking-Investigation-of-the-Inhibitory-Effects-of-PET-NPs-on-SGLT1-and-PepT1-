@@ -48,13 +48,4 @@ These transporters are essential for **glucose and peptide absorption in the sma
   - ΔG = **−7.4 kcal/mol**
   - Ki ≈ **5.96 µM**
 
-📌 PET nanoplastics may:
-- Occupy substrate-binding sites  
-- Interfere with transporter function  
-- Reduce nutrient absorption efficiency  
 
----
-
----
-
-## 📁 Repository Structure
