@@ -1,5 +1,7 @@
 # 🧬 Molecular Docking Investigation of PET Nanoplastics on SGLT1 and PepT1
 
+<img width="1366" height="753" alt="PCs" src="https://github.com/user-attachments/assets/1e94de51-5801-4df7-92fa-b78a2b12802f" />
+
 ## 📌 Overview
 This repository contains the data, outputs, and supporting materials for the study titled:
 
