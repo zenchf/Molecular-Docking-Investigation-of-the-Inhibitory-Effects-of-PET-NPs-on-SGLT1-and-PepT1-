@@ -1,0 +1,16 @@
+receptor = 7PN1_adt.pdbqt
+ligand = PET_n_4_adt.pdbqt
+
+center_x = 100.690
+center_y = 107.895
+center_z = 108.050
+
+size_x = 50
+size_y = 50
+size_z = 50
+
+exhaustiveness = 20
+num_modes = 15
+energy_range = 5
+cpu = 5
+seed = 42

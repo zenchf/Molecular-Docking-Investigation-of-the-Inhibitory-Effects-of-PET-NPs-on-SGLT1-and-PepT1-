@@ -1,0 +1,41 @@
+#################################################################
+# If you used AutoDock Vina in your work, please cite:          #
+#                                                               #
+# O. Trott, A. J. Olson,                                        #
+# AutoDock Vina: improving the speed and accuracy of docking    #
+# with a new scoring function, efficient optimization and       #
+# multithreading, Journal of Computational Chemistry 31 (2010)  #
+# 455-461                                                       #
+#                                                               #
+# DOI 10.1002/jcc.21334                                         #
+#                                                               #
+# Please see http://vina.scripps.edu for more information.      #
+#################################################################
+
+WARNING: The search space volume > 27000 Angstrom^3 (See FAQ)
+Reading input ... done.
+Setting up the scoring function ... done.
+Analyzing the binding site ... done.
+Using random seed: 42
+Performing search ... done.
+Refining results ... done.
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -9.8      0.000      0.000
+   2         -9.5      1.627      2.669
+   3         -9.4      1.969      3.511
+   4         -9.3      1.953      3.306
+   5         -8.8      4.508     15.511
+   6         -8.8      2.383      3.326
+   7         -8.5      3.750     15.052
+   8         -8.5      3.928     14.949
+   9         -8.5      3.321      8.842
+  10         -8.5      3.981      9.010
+  11         -8.4      3.708     15.094
+  12         -8.4      3.531     14.560
+  13         -8.4      1.524      2.251
+  14         -8.3      6.896     13.520
+  15         -8.3     12.691     18.020
+Writing output ... done.

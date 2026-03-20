@@ -1,0 +1,1620 @@
+MODEL 1
+REMARK VINA RESULT:      -9.8      0.000      0.000
+REMARK  19 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_2  and  C1_3 
+REMARK    2  A    between atoms: C1_3  and  C2_5 
+REMARK    3  A    between atoms: C7_10  and  C8_11 
+REMARK    4  A    between atoms: C8_11  and  O3_12 
+REMARK    5  A    between atoms: O3_12  and  C9_14 
+REMARK    6  A    between atoms: C9_14  and  C10_15 
+REMARK    7  A    between atoms: C10_15  and  O1_16 
+REMARK    8  A    between atoms: O1_16  and  C1_17 
+REMARK    9  A    between atoms: C1_17  and  C2_19 
+REMARK   10  A    between atoms: C7_24  and  C8_25 
+REMARK   11  A    between atoms: C8_25  and  O3_26 
+REMARK   12  A    between atoms: O3_26  and  C9_28 
+REMARK   13  A    between atoms: C9_28  and  C10_29 
+REMARK   14  A    between atoms: C10_29  and  O1_30 
+REMARK   15  A    between atoms: O1_30  and  C1_31 
+REMARK   16  A    between atoms: C1_31  and  C2_33 
+REMARK   17  A    between atoms: C7_38  and  C8_39 
+REMARK   18  A    between atoms: C8_39  and  O3_40 
+REMARK   19  A    between atoms: O3_40  and  C9_42 
+ROOT
+ATOM      1  C2  PET     2     101.191 109.420 109.800  1.00  0.00     0.039 A 
+ATOM      2  C3  PET     2      99.236 109.494 111.551  1.00  0.00     0.018 A 
+ATOM      3  C4  PET     2     100.609 109.941 111.100  1.00  0.00     0.018 A 
+ATOM      4  C5  PET     2     100.407 108.456 108.946  1.00  0.00     0.018 A 
+ATOM      5  C6  PET     2      99.036 108.009 109.397  1.00  0.00     0.018 A 
+ATOM      6  C7  PET     2      98.455 108.530 110.699  1.00  0.00     0.039 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C8  PET     2      96.986 108.022 111.136  1.00  0.00     0.293 C 
+ATOM      8  O4  PET     2      96.171 107.420 110.418  1.00  0.00    -0.259 OA
+BRANCH   7   9
+ATOM      9  O3  PET     2      96.751 108.373 112.491  1.00  0.00    -0.315 OA
+BRANCH   9  10
+ATOM     10  C9  PET     2      96.532 107.403 113.593  1.00  0.00     0.206 C 
+BRANCH  10  11
+ATOM     11  C10 PET     2      95.043 107.716 114.285  1.00  0.00     0.206 C 
+BRANCH  11  12
+ATOM     12  O1  PET     3      94.209 108.436 113.284  1.00  0.00    -0.315 OA
+BRANCH  12  13
+ATOM     13  C1  PET     3      92.822 108.189 113.084  1.00  0.00     0.293 C 
+ATOM     14  O2  PET     3      91.918 108.736 113.738  1.00  0.00    -0.259 OA
+BRANCH  13  15
+ATOM     15  C2  PET     3      92.624 107.107 111.903  1.00  0.00     0.039 A 
+ATOM     16  C4  PET     3      93.384 105.798 111.991  1.00  0.00     0.018 A 
+ATOM     17  C3  PET     3      93.233 104.759 110.906  1.00  0.00     0.018 A 
+ATOM     18  C7  PET     3      92.322 105.028 109.732  1.00  0.00     0.039 A 
+ATOM     19  C6  PET     3      91.561 106.336 109.645  1.00  0.00     0.018 A 
+ATOM     20  C5  PET     3      91.712 107.377 110.734  1.00  0.00     0.018 A 
+BRANCH  18  21
+ATOM     21  C8  PET     3      92.162 103.921 108.569  1.00  0.00     0.293 C 
+ATOM     22  O4  PET     3      93.002 103.684 107.680  1.00  0.00    -0.259 OA
+BRANCH  21  23
+ATOM     23  O3  PET     3      90.916 103.227 108.676  1.00  0.00    -0.318 OA
+BRANCH  23  24
+ATOM     24  C9  PET     3      90.546 102.452 109.915  1.00  0.00     0.174 C 
+ATOM     25  C10 PET     3      89.296 101.396 109.603  1.00  0.00     0.034 C 
+ENDBRANCH  23  24
+ENDBRANCH  21  23
+ENDBRANCH  18  21
+ENDBRANCH  13  15
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  26
+ATOM     26  C1  PET     2     102.660 109.914 109.352  1.00  0.00     0.293 C 
+ATOM     27  O2  PET     2     103.155 111.033 109.568  1.00  0.00    -0.259 OA
+BRANCH  26  28
+ATOM     28  O1  PET     2     103.329 108.865 108.665  1.00  0.00    -0.315 OA
+BRANCH  28  29
+ATOM     29  C10 PET     1     103.667 107.545 109.269  1.00  0.00     0.206 C 
+BRANCH  29  30
+ATOM     30  C9  PET     1     104.980 107.805 110.272  1.00  0.00     0.206 C 
+BRANCH  30  31
+ATOM     31  O3  PET     1     104.522 108.075 111.666  1.00  0.00    -0.315 OA
+BRANCH  31  32
+ATOM     32  C8  PET     1     105.436 108.269 112.747  1.00  0.00     0.293 C 
+ATOM     33  O4  PET     1     105.972 107.337 113.371  1.00  0.00    -0.259 OA
+BRANCH  32  34
+ATOM     34  C7  PET     1     105.662 109.844 113.021  1.00  0.00     0.039 A 
+ATOM     35  C3  PET     1     106.077 110.782 111.913  1.00  0.00     0.018 A 
+ATOM     36  C4  PET     1     106.281 112.255 112.209  1.00  0.00     0.019 A 
+ATOM     37  C2  PET     1     106.069 112.786 113.613  1.00  0.00     0.037 A 
+ATOM     38  C5  PET     1     105.651 111.842 114.718  1.00  0.00     0.019 A 
+ATOM     39  C6  PET     1     105.448 110.375 114.423  1.00  0.00     0.018 A 
+BRANCH  37  40
+ATOM     40  C1  PET     1     106.278 114.351 113.970  1.00  0.00     0.176 C 
+ATOM     41  O2  PET     1     106.942 114.765 114.946  1.00  0.00    -0.646 OA
+BRANCH  40  42
+ATOM     42  O1  PET     1     105.624 115.311 113.055  1.00  0.00    -0.773 OA
+ATOM     43  H11 PET     1     106.229 115.873 112.566  1.00  0.00     0.167 HD
+ENDBRANCH  40  42
+ENDBRANCH  37  40
+ENDBRANCH  32  34
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  29  30
+ENDBRANCH  28  29
+ENDBRANCH  26  28
+ENDBRANCH   1  26
+TORSDOF 19
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:      -9.5      1.627      2.669
+REMARK  19 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_2  and  C1_3 
+REMARK    2  A    between atoms: C1_3  and  C2_5 
+REMARK    3  A    between atoms: C7_10  and  C8_11 
+REMARK    4  A    between atoms: C8_11  and  O3_12 
+REMARK    5  A    between atoms: O3_12  and  C9_14 
+REMARK    6  A    between atoms: C9_14  and  C10_15 
+REMARK    7  A    between atoms: C10_15  and  O1_16 
+REMARK    8  A    between atoms: O1_16  and  C1_17 
+REMARK    9  A    between atoms: C1_17  and  C2_19 
+REMARK   10  A    between atoms: C7_24  and  C8_25 
+REMARK   11  A    between atoms: C8_25  and  O3_26 
+REMARK   12  A    between atoms: O3_26  and  C9_28 
+REMARK   13  A    between atoms: C9_28  and  C10_29 
+REMARK   14  A    between atoms: C10_29  and  O1_30 
+REMARK   15  A    between atoms: O1_30  and  C1_31 
+REMARK   16  A    between atoms: C1_31  and  C2_33 
+REMARK   17  A    between atoms: C7_38  and  C8_39 
+REMARK   18  A    between atoms: C8_39  and  O3_40 
+REMARK   19  A    between atoms: O3_40  and  C9_42 
+ROOT
+ATOM      1  C2  PET     2     101.151 108.780 109.898  1.00  0.00     0.039 A 
+ATOM      2  C3  PET     2      98.895 107.702 110.699  1.00  0.00     0.018 A 
+ATOM      3  C4  PET     2     100.128 107.662 109.824  1.00  0.00     0.018 A 
+ATOM      4  C5  PET     2     100.949 109.937 110.843  1.00  0.00     0.018 A 
+ATOM      5  C6  PET     2      99.717 109.976 111.716  1.00  0.00     0.018 A 
+ATOM      6  C7  PET     2      98.694 108.858 111.642  1.00  0.00     0.039 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C8  PET     2      97.394 108.948 112.596  1.00  0.00     0.293 C 
+ATOM      8  O4  PET     2      97.149 109.842 113.423  1.00  0.00    -0.259 OA
+BRANCH   7   9
+ATOM      9  O3  PET     2      96.554 107.830 112.354  1.00  0.00    -0.315 OA
+BRANCH   9  10
+ATOM     10  C9  PET     2      95.104 107.909 112.050  1.00  0.00     0.206 C 
+BRANCH  10  11
+ATOM     11  C10 PET     2      94.402 106.441 112.434  1.00  0.00     0.206 C 
+BRANCH  11  12
+ATOM     12  O1  PET     3      94.944 105.412 111.505  1.00  0.00    -0.315 OA
+BRANCH  12  13
+ATOM     13  C1  PET     3      94.705 105.407 110.102  1.00  0.00     0.293 C 
+ATOM     14  O2  PET     3      95.539 105.768 109.254  1.00  0.00    -0.259 OA
+BRANCH  13  15
+ATOM     15  C2  PET     3      93.211 104.874 109.805  1.00  0.00     0.039 A 
+ATOM     16  C4  PET     3      92.691 103.699 110.610  1.00  0.00     0.018 A 
+ATOM     17  C3  PET     3      91.301 103.165 110.361  1.00  0.00     0.018 A 
+ATOM     18  C7  PET     3      90.429 103.805 109.307  1.00  0.00     0.039 A 
+ATOM     19  C6  PET     3      90.948 104.982 108.503  1.00  0.00     0.018 A 
+ATOM     20  C5  PET     3      92.342 105.518 108.754  1.00  0.00     0.018 A 
+BRANCH  18  21
+ATOM     21  C8  PET     3      88.945 103.235 109.037  1.00  0.00     0.293 C 
+ATOM     22  O4  PET     3      88.675 102.072 108.680  1.00  0.00    -0.259 OA
+BRANCH  21  23
+ATOM     23  O3  PET     3      87.950 104.239 109.258  1.00  0.00    -0.318 OA
+BRANCH  23  24
+ATOM     24  C9  PET     3      86.928 104.584 108.205  1.00  0.00     0.174 C 
+ATOM     25  C10 PET     3      87.642 105.366 106.919  1.00  0.00     0.034 C 
+ENDBRANCH  23  24
+ENDBRANCH  21  23
+ENDBRANCH  18  21
+ENDBRANCH  13  15
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  26
+ATOM     26  C1  PET     2     102.452 108.708 108.947  1.00  0.00     0.293 C 
+ATOM     27  O2  PET     2     103.035 109.675 108.428  1.00  0.00    -0.259 OA
+BRANCH  26  28
+ATOM     28  O1  PET     2     102.853 107.355 108.786  1.00  0.00    -0.315 OA
+BRANCH  28  29
+ATOM     29  C10 PET     1     103.447 106.519 109.867  1.00  0.00     0.206 C 
+BRANCH  29  30
+ATOM     30  C9  PET     1     104.797 107.340 110.415  1.00  0.00     0.206 C 
+BRANCH  30  31
+ATOM     31  O3  PET     1     104.521 107.963 111.742  1.00  0.00    -0.315 OA
+BRANCH  31  32
+ATOM     32  C8  PET     1     105.547 108.178 112.715  1.00  0.00     0.293 C 
+ATOM     33  O4  PET     1     106.217 107.262 113.221  1.00  0.00    -0.259 OA
+BRANCH  32  34
+ATOM     34  C7  PET     1     105.697 109.752 113.040  1.00  0.00     0.039 A 
+ATOM     35  C3  PET     1     105.538 110.283 114.444  1.00  0.00     0.018 A 
+ATOM     36  C4  PET     1     105.684 111.768 114.709  1.00  0.00     0.019 A 
+ATOM     37  C2  PET     1     105.990 112.719 113.569  1.00  0.00     0.037 A 
+ATOM     38  C5  PET     1     106.150 112.181 112.164  1.00  0.00     0.019 A 
+ATOM     39  C6  PET     1     106.004 110.702 111.900  1.00  0.00     0.018 A 
+BRANCH  37  40
+ATOM     40  C1  PET     1     106.152 114.312 113.811  1.00  0.00     0.176 C 
+ATOM     41  O2  PET     1     106.834 114.816 114.730  1.00  0.00    -0.646 OA
+BRANCH  40  42
+ATOM     42  O1  PET     1     105.429 115.182 112.859  1.00  0.00    -0.773 OA
+ATOM     43  H11 PET     1     104.879 115.854 113.269  1.00  0.00     0.167 HD
+ENDBRANCH  40  42
+ENDBRANCH  37  40
+ENDBRANCH  32  34
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  29  30
+ENDBRANCH  28  29
+ENDBRANCH  26  28
+ENDBRANCH   1  26
+TORSDOF 19
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:      -9.4      1.969      3.511
+REMARK  19 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_2  and  C1_3 
+REMARK    2  A    between atoms: C1_3  and  C2_5 
+REMARK    3  A    between atoms: C7_10  and  C8_11 
+REMARK    4  A    between atoms: C8_11  and  O3_12 
+REMARK    5  A    between atoms: O3_12  and  C9_14 
+REMARK    6  A    between atoms: C9_14  and  C10_15 
+REMARK    7  A    between atoms: C10_15  and  O1_16 
+REMARK    8  A    between atoms: O1_16  and  C1_17 
+REMARK    9  A    between atoms: C1_17  and  C2_19 
+REMARK   10  A    between atoms: C7_24  and  C8_25 
+REMARK   11  A    between atoms: C8_25  and  O3_26 
+REMARK   12  A    between atoms: O3_26  and  C9_28 
+REMARK   13  A    between atoms: C9_28  and  C10_29 
+REMARK   14  A    between atoms: C10_29  and  O1_30 
+REMARK   15  A    between atoms: O1_30  and  C1_31 
+REMARK   16  A    between atoms: C1_31  and  C2_33 
+REMARK   17  A    between atoms: C7_38  and  C8_39 
+REMARK   18  A    between atoms: C8_39  and  O3_40 
+REMARK   19  A    between atoms: O3_40  and  C9_42 
+ROOT
+ATOM      1  C2  PET     2     100.868 109.403 109.875  1.00  0.00     0.039 A 
+ATOM      2  C3  PET     2      98.600 108.125 109.537  1.00  0.00     0.018 A 
+ATOM      3  C4  PET     2      99.983 108.491 109.048  1.00  0.00     0.018 A 
+ATOM      4  C5  PET     2     100.378 109.951 111.192  1.00  0.00     0.018 A 
+ATOM      5  C6  PET     2      98.997 109.586 111.681  1.00  0.00     0.018 A 
+ATOM      6  C7  PET     2      98.111 108.673 110.852  1.00  0.00     0.039 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C8  PET     2      96.643 108.314 111.419  1.00  0.00     0.293 C 
+ATOM      8  O4  PET     2      96.129 108.751 112.461  1.00  0.00    -0.259 OA
+BRANCH   7   9
+ATOM      9  O3  PET     2      96.009 107.400 110.536  1.00  0.00    -0.315 OA
+BRANCH   9  10
+ATOM     10  C9  PET     2      94.819 106.580 110.876  1.00  0.00     0.206 C 
+BRANCH  10  11
+ATOM     11  C10 PET     2      94.709 105.327 109.775  1.00  0.00     0.206 C 
+BRANCH  11  12
+ATOM     12  O1  PET     3      93.326 104.781 109.832  1.00  0.00    -0.315 OA
+BRANCH  12  13
+ATOM     13  C1  PET     3      92.669 104.171 108.727  1.00  0.00     0.293 C 
+ATOM     14  O2  PET     3      93.261 103.699 107.741  1.00  0.00    -0.259 OA
+BRANCH  13  15
+ATOM     15  C2  PET     3      91.071 104.200 108.957  1.00  0.00     0.039 A 
+ATOM     16  C4  PET     3      90.293 102.912 108.770  1.00  0.00     0.018 A 
+ATOM     17  C3  PET     3      88.797 102.894 108.971  1.00  0.00     0.018 A 
+ATOM     18  C7  PET     3      88.077 104.163 109.358  1.00  0.00     0.039 A 
+ATOM     19  C6  PET     3      88.855 105.451 109.546  1.00  0.00     0.018 A 
+ATOM     20  C5  PET     3      90.356 105.469 109.346  1.00  0.00     0.018 A 
+BRANCH  18  21
+ATOM     21  C8  PET     3      86.478 104.148 109.569  1.00  0.00     0.293 C 
+ATOM     22  O4  PET     3      85.898 104.111 110.671  1.00  0.00    -0.259 OA
+BRANCH  21  23
+ATOM     23  O3  PET     3      85.785 104.178 108.318  1.00  0.00    -0.318 OA
+BRANCH  23  24
+ATOM     24  C9  PET     3      85.325 102.915 107.638  1.00  0.00     0.174 C 
+ATOM     25  C10 PET     3      86.235 102.608 106.276  1.00  0.00     0.034 C 
+ENDBRANCH  23  24
+ENDBRANCH  21  23
+ENDBRANCH  18  21
+ENDBRANCH  13  15
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  26
+ATOM     26  C1  PET     2     102.336 109.777 109.320  1.00  0.00     0.293 C 
+ATOM     27  O2  PET     2     102.937 110.849 109.502  1.00  0.00    -0.259 OA
+BRANCH  26  28
+ATOM     28  O1  PET     2     102.862 108.683 108.583  1.00  0.00    -0.315 OA
+BRANCH  28  29
+ATOM     29  C10 PET     1     103.228 107.365 109.177  1.00  0.00     0.206 C 
+BRANCH  29  30
+ATOM     30  C9  PET     1     104.619 107.618 110.070  1.00  0.00     0.206 C 
+BRANCH  30  31
+ATOM     31  O3  PET     1     104.273 108.032 111.461  1.00  0.00    -0.315 OA
+BRANCH  31  32
+ATOM     32  C8  PET     1     105.241 108.065 112.512  1.00  0.00     0.293 C 
+ATOM     33  O4  PET     1     105.734 107.046 113.026  1.00  0.00    -0.259 OA
+BRANCH  32  34
+ATOM     34  C7  PET     1     105.589 109.590 112.913  1.00  0.00     0.039 A 
+ATOM     35  C3  PET     1     105.462 110.076 114.336  1.00  0.00     0.018 A 
+ATOM     36  C4  PET     1     105.796 111.517 114.673  1.00  0.00     0.019 A 
+ATOM     37  C2  PET     1     106.257 112.466 113.585  1.00  0.00     0.037 A 
+ATOM     38  C5  PET     1     106.383 111.972 112.161  1.00  0.00     0.019 A 
+ATOM     39  C6  PET     1     106.050 110.538 111.825  1.00  0.00     0.018 A 
+BRANCH  37  40
+ATOM     40  C1  PET     1     106.621 114.011 113.904  1.00  0.00     0.176 C 
+ATOM     41  O2  PET     1     106.540 114.531 115.038  1.00  0.00    -0.646 OA
+BRANCH  40  42
+ATOM     42  O1  PET     1     107.072 114.815 112.748  1.00  0.00    -0.773 OA
+ATOM     43  H11 PET     1     107.503 115.641 112.979  1.00  0.00     0.167 HD
+ENDBRANCH  40  42
+ENDBRANCH  37  40
+ENDBRANCH  32  34
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  29  30
+ENDBRANCH  28  29
+ENDBRANCH  26  28
+ENDBRANCH   1  26
+TORSDOF 19
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:      -9.3      1.953      3.306
+REMARK  19 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_2  and  C1_3 
+REMARK    2  A    between atoms: C1_3  and  C2_5 
+REMARK    3  A    between atoms: C7_10  and  C8_11 
+REMARK    4  A    between atoms: C8_11  and  O3_12 
+REMARK    5  A    between atoms: O3_12  and  C9_14 
+REMARK    6  A    between atoms: C9_14  and  C10_15 
+REMARK    7  A    between atoms: C10_15  and  O1_16 
+REMARK    8  A    between atoms: O1_16  and  C1_17 
+REMARK    9  A    between atoms: C1_17  and  C2_19 
+REMARK   10  A    between atoms: C7_24  and  C8_25 
+REMARK   11  A    between atoms: C8_25  and  O3_26 
+REMARK   12  A    between atoms: O3_26  and  C9_28 
+REMARK   13  A    between atoms: C9_28  and  C10_29 
+REMARK   14  A    between atoms: C10_29  and  O1_30 
+REMARK   15  A    between atoms: O1_30  and  C1_31 
+REMARK   16  A    between atoms: C1_31  and  C2_33 
+REMARK   17  A    between atoms: C7_38  and  C8_39 
+REMARK   18  A    between atoms: C8_39  and  O3_40 
+REMARK   19  A    between atoms: O3_40  and  C9_42 
+ROOT
+ATOM      1  C2  PET     2      99.325 108.994 111.124  1.00  0.00     0.039 A 
+ATOM      2  C3  PET     2      97.030 107.729 111.289  1.00  0.00     0.018 A 
+ATOM      3  C4  PET     2      98.385 107.907 110.640  1.00  0.00     0.018 A 
+ATOM      4  C5  PET     2      98.919 109.904 112.255  1.00  0.00     0.018 A 
+ATOM      5  C6  PET     2      97.567 109.726 112.903  1.00  0.00     0.018 A 
+ATOM      6  C7  PET     2      96.626 108.639 112.418  1.00  0.00     0.039 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C8  PET     2      95.191 108.491 113.144  1.00  0.00     0.293 C 
+ATOM      8  O4  PET     2      94.984 108.477 114.368  1.00  0.00    -0.259 OA
+BRANCH   7   9
+ATOM      9  O3  PET     2      94.176 108.371 112.159  1.00  0.00    -0.315 OA
+BRANCH   9  10
+ATOM     10  C9  PET     2      92.866 107.704 112.368  1.00  0.00     0.206 C 
+BRANCH  10  11
+ATOM     11  C10 PET     2      93.132 106.065 112.561  1.00  0.00     0.206 C 
+BRANCH  11  12
+ATOM     12  O1  PET     3      94.180 105.649 111.590  1.00  0.00    -0.315 OA
+BRANCH  12  13
+ATOM     13  C1  PET     3      94.148 104.424 110.865  1.00  0.00     0.293 C 
+ATOM     14  O2  PET     3      95.134 103.686 110.705  1.00  0.00    -0.259 OA
+BRANCH  13  15
+ATOM     15  C2  PET     3      92.659 104.165 110.298  1.00  0.00     0.039 A 
+ATOM     16  C4  PET     3      92.149 105.053 109.180  1.00  0.00     0.018 A 
+ATOM     17  C3  PET     3      90.760 104.849 108.623  1.00  0.00     0.018 A 
+ATOM     18  C7  PET     3      89.881 103.757 109.183  1.00  0.00     0.039 A 
+ATOM     19  C6  PET     3      90.391 102.867 110.300  1.00  0.00     0.018 A 
+ATOM     20  C5  PET     3      91.784 103.072 110.858  1.00  0.00     0.018 A 
+BRANCH  18  21
+ATOM     21  C8  PET     3      88.396 103.539 108.592  1.00  0.00     0.293 C 
+ATOM     22  O4  PET     3      87.476 102.926 109.166  1.00  0.00    -0.259 OA
+BRANCH  21  23
+ATOM     23  O3  PET     3      88.253 104.141 107.303  1.00  0.00    -0.318 OA
+BRANCH  23  24
+ATOM     24  C9  PET     3      86.934 104.144 106.573  1.00  0.00     0.174 C 
+ATOM     25  C10 PET     3      86.808 102.819 105.571  1.00  0.00     0.034 C 
+ENDBRANCH  23  24
+ENDBRANCH  21  23
+ENDBRANCH  18  21
+ENDBRANCH  13  15
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  26
+ATOM     26  C1  PET     2     100.760 109.159 110.405  1.00  0.00     0.293 C 
+ATOM     27  O2  PET     2     101.123 110.119 109.704  1.00  0.00    -0.259 OA
+BRANCH  26  28
+ATOM     28  O1  PET     2     101.574 108.032 110.696  1.00  0.00    -0.315 OA
+BRANCH  28  29
+ATOM     29  C10 PET     1     102.358 107.275 109.679  1.00  0.00     0.206 C 
+BRANCH  29  30
+ATOM     30  C9  PET     1     103.848 106.959 110.368  1.00  0.00     0.206 C 
+BRANCH  30  31
+ATOM     31  O3  PET     1     104.262 108.089 111.249  1.00  0.00    -0.315 OA
+BRANCH  31  32
+ATOM     32  C8  PET     1     105.633 108.363 111.549  1.00  0.00     0.293 C 
+ATOM     33  O4  PET     1     106.584 107.727 111.064  1.00  0.00    -0.259 OA
+BRANCH  32  34
+ATOM     34  C7  PET     1     105.749 109.597 112.585  1.00  0.00     0.039 A 
+ATOM     35  C3  PET     1     105.443 109.422 114.052  1.00  0.00     0.018 A 
+ATOM     36  C4  PET     1     105.562 110.604 114.993  1.00  0.00     0.019 A 
+ATOM     37  C2  PET     1     105.987 111.959 114.464  1.00  0.00     0.037 A 
+ATOM     38  C5  PET     1     106.294 112.128 112.992  1.00  0.00     0.019 A 
+ATOM     39  C6  PET     1     106.175 110.950 112.055  1.00  0.00     0.018 A 
+BRANCH  37  40
+ATOM     40  C1  PET     1     106.124 113.247 115.436  1.00  0.00     0.176 C 
+ATOM     41  O2  PET     1     106.562 114.359 115.068  1.00  0.00    -0.646 OA
+BRANCH  40  42
+ATOM     42  O1  PET     1     105.690 113.044 116.834  1.00  0.00    -0.773 OA
+ATOM     43  H11 PET     1     105.222 112.221 116.993  1.00  0.00     0.167 HD
+ENDBRANCH  40  42
+ENDBRANCH  37  40
+ENDBRANCH  32  34
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  29  30
+ENDBRANCH  28  29
+ENDBRANCH  26  28
+ENDBRANCH   1  26
+TORSDOF 19
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:      -8.8      4.508     15.511
+REMARK  19 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_2  and  C1_3 
+REMARK    2  A    between atoms: C1_3  and  C2_5 
+REMARK    3  A    between atoms: C7_10  and  C8_11 
+REMARK    4  A    between atoms: C8_11  and  O3_12 
+REMARK    5  A    between atoms: O3_12  and  C9_14 
+REMARK    6  A    between atoms: C9_14  and  C10_15 
+REMARK    7  A    between atoms: C10_15  and  O1_16 
+REMARK    8  A    between atoms: O1_16  and  C1_17 
+REMARK    9  A    between atoms: C1_17  and  C2_19 
+REMARK   10  A    between atoms: C7_24  and  C8_25 
+REMARK   11  A    between atoms: C8_25  and  O3_26 
+REMARK   12  A    between atoms: O3_26  and  C9_28 
+REMARK   13  A    between atoms: C9_28  and  C10_29 
+REMARK   14  A    between atoms: C10_29  and  O1_30 
+REMARK   15  A    between atoms: O1_30  and  C1_31 
+REMARK   16  A    between atoms: C1_31  and  C2_33 
+REMARK   17  A    between atoms: C7_38  and  C8_39 
+REMARK   18  A    between atoms: C8_39  and  O3_40 
+REMARK   19  A    between atoms: O3_40  and  C9_42 
+ROOT
+ATOM      1  C2  PET     2      88.129 103.415 109.170  1.00  0.00     0.039 A 
+ATOM      2  C3  PET     2      89.636 105.561 109.031  1.00  0.00     0.018 A 
+ATOM      3  C4  PET     2      88.278 104.924 109.220  1.00  0.00     0.018 A 
+ATOM      4  C5  PET     2      89.333 102.539 108.934  1.00  0.00     0.018 A 
+ATOM      5  C6  PET     2      90.690 103.175 108.746  1.00  0.00     0.018 A 
+ATOM      6  C7  PET     2      90.838 104.684 108.795  1.00  0.00     0.039 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C8  PET     2      92.310 105.314 108.587  1.00  0.00     0.293 C 
+ATOM      8  O4  PET     2      92.748 105.834 107.548  1.00  0.00    -0.259 OA
+BRANCH   7   9
+ATOM      9  O3  PET     2      93.052 105.181 109.790  1.00  0.00    -0.315 OA
+BRANCH   9  10
+ATOM     10  C9  PET     2      93.604 106.313 110.576  1.00  0.00     0.206 C 
+BRANCH  10  11
+ATOM     11  C10 PET     2      95.213 105.996 110.902  1.00  0.00     0.206 C 
+BRANCH  11  12
+ATOM     12  O1  PET     3      96.029 107.090 110.309  1.00  0.00    -0.315 OA
+BRANCH  12  13
+ATOM     13  C1  PET     3      96.698 108.084 111.077  1.00  0.00     0.293 C 
+ATOM     14  O2  PET     3      96.171 108.712 112.011  1.00  0.00    -0.259 OA
+BRANCH  13  15
+ATOM     15  C2  PET     3      98.212 108.259 110.544  1.00  0.00     0.039 A 
+ATOM     16  C4  PET     3      98.437 109.008 109.246  1.00  0.00     0.018 A 
+ATOM     17  C3  PET     3      99.836 109.190 108.708  1.00  0.00     0.018 A 
+ATOM     18  C7  PET     3     101.011 108.624 109.468  1.00  0.00     0.039 A 
+ATOM     19  C6  PET     3     100.787 107.876 110.768  1.00  0.00     0.018 A 
+ATOM     20  C5  PET     3      99.384 107.694 111.308  1.00  0.00     0.018 A 
+BRANCH  18  21
+ATOM     21  C8  PET     3     102.506 108.814 108.893  1.00  0.00     0.293 C 
+ATOM     22  O4  PET     3     103.252 107.894 108.507  1.00  0.00    -0.259 OA
+BRANCH  21  23
+ATOM     23  O3  PET     3     102.889 110.192 108.879  1.00  0.00    -0.318 OA
+BRANCH  23  24
+ATOM     24  C9  PET     3     102.690 111.081 110.080  1.00  0.00     0.174 C 
+ATOM     25  C10 PET     3     103.760 110.685 111.295  1.00  0.00     0.034 C 
+ENDBRANCH  23  24
+ENDBRANCH  21  23
+ENDBRANCH  18  21
+ENDBRANCH  13  15
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  26
+ATOM     26  C1  PET     2      86.664 102.770 109.370  1.00  0.00     0.293 C 
+ATOM     27  O2  PET     2      86.223 102.263 110.414  1.00  0.00    -0.259 OA
+BRANCH  26  28
+ATOM     28  O1  PET     2      85.927 102.871 108.159  1.00  0.00    -0.315 OA
+BRANCH  28  29
+ATOM     29  C10 PET     1      85.602 101.718 107.273  1.00  0.00     0.206 C 
+BRANCH  29  30
+ATOM     30  C9  PET     1      85.348 102.350 105.746  1.00  0.00     0.206 C 
+BRANCH  30  31
+ATOM     31  O3  PET     1      86.652 102.624 105.075  1.00  0.00    -0.315 OA
+BRANCH  31  32
+ATOM     32  C8  PET     1      86.823 103.697 104.146  1.00  0.00     0.293 C 
+ATOM     33  O4  PET     1      87.350 103.562 103.028  1.00  0.00    -0.259 OA
+BRANCH  32  34
+ATOM     34  C7  PET     1      86.236 105.073 104.756  1.00  0.00     0.039 A 
+ATOM     35  C3  PET     1      85.185 105.871 104.023  1.00  0.00     0.018 A 
+ATOM     36  C4  PET     1      84.660 107.159 104.627  1.00  0.00     0.019 A 
+ATOM     37  C2  PET     1      85.187 107.644 105.963  1.00  0.00     0.037 A 
+ATOM     38  C5  PET     1      86.239 106.838 106.694  1.00  0.00     0.019 A 
+ATOM     39  C6  PET     1      86.762 105.556 106.091  1.00  0.00     0.018 A 
+BRANCH  37  40
+ATOM     40  C1  PET     1      84.653 109.014 106.641  1.00  0.00     0.176 C 
+ATOM     41  O2  PET     1      84.309 109.116 107.839  1.00  0.00    -0.646 OA
+BRANCH  40  42
+ATOM     42  O1  PET     1      84.586 110.188 105.745  1.00  0.00    -0.773 OA
+ATOM     43  H11 PET     1      85.115 110.938 106.028  1.00  0.00     0.167 HD
+ENDBRANCH  40  42
+ENDBRANCH  37  40
+ENDBRANCH  32  34
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  29  30
+ENDBRANCH  28  29
+ENDBRANCH  26  28
+ENDBRANCH   1  26
+TORSDOF 19
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:      -8.8      2.383      3.326
+REMARK  19 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_2  and  C1_3 
+REMARK    2  A    between atoms: C1_3  and  C2_5 
+REMARK    3  A    between atoms: C7_10  and  C8_11 
+REMARK    4  A    between atoms: C8_11  and  O3_12 
+REMARK    5  A    between atoms: O3_12  and  C9_14 
+REMARK    6  A    between atoms: C9_14  and  C10_15 
+REMARK    7  A    between atoms: C10_15  and  O1_16 
+REMARK    8  A    between atoms: O1_16  and  C1_17 
+REMARK    9  A    between atoms: C1_17  and  C2_19 
+REMARK   10  A    between atoms: C7_24  and  C8_25 
+REMARK   11  A    between atoms: C8_25  and  O3_26 
+REMARK   12  A    between atoms: O3_26  and  C9_28 
+REMARK   13  A    between atoms: C9_28  and  C10_29 
+REMARK   14  A    between atoms: C10_29  and  O1_30 
+REMARK   15  A    between atoms: O1_30  and  C1_31 
+REMARK   16  A    between atoms: C1_31  and  C2_33 
+REMARK   17  A    between atoms: C7_38  and  C8_39 
+REMARK   18  A    between atoms: C8_39  and  O3_40 
+REMARK   19  A    between atoms: O3_40  and  C9_42 
+ROOT
+ATOM      1  C2  PET     2      98.995 109.453 110.766  1.00  0.00     0.039 A 
+ATOM      2  C3  PET     2      96.828 107.977 110.617  1.00  0.00     0.018 A 
+ATOM      3  C4  PET     2      98.076 108.541 109.975  1.00  0.00     0.018 A 
+ATOM      4  C5  PET     2      98.674 109.803 112.196  1.00  0.00     0.018 A 
+ATOM      5  C6  PET     2      97.427 109.241 112.837  1.00  0.00     0.018 A 
+ATOM      6  C7  PET     2      96.508 108.328 112.046  1.00  0.00     0.039 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C8  PET     2      95.188 107.754 112.777  1.00  0.00     0.293 C 
+ATOM      8  O4  PET     2      94.350 106.982 112.283  1.00  0.00    -0.259 OA
+BRANCH   7   9
+ATOM      9  O3  PET     2      95.118 108.274 114.096  1.00  0.00    -0.315 OA
+BRANCH   9  10
+ATOM     10  C9  PET     2      94.155 109.309 114.550  1.00  0.00     0.206 C 
+BRANCH  10  11
+ATOM     11  C10 PET     2      92.672 108.579 114.798  1.00  0.00     0.206 C 
+BRANCH  11  12
+ATOM     12  O1  PET     3      91.675 109.242 113.914  1.00  0.00    -0.315 OA
+BRANCH  12  13
+ATOM     13  C1  PET     3      91.838 109.389 112.508  1.00  0.00     0.293 C 
+ATOM     14  O2  PET     3      92.672 110.146 111.981  1.00  0.00    -0.259 OA
+BRANCH  13  15
+ATOM     15  C2  PET     3      90.786 108.441 111.734  1.00  0.00     0.039 A 
+ATOM     16  C4  PET     3      89.307 108.748 111.864  1.00  0.00     0.018 A 
+ATOM     17  C3  PET     3      88.288 107.884 111.161  1.00  0.00     0.018 A 
+ATOM     18  C7  PET     3      88.746 106.712 110.327  1.00  0.00     0.039 A 
+ATOM     19  C6  PET     3      90.225 106.406 110.195  1.00  0.00     0.018 A 
+ATOM     20  C5  PET     3      91.247 107.273 110.899  1.00  0.00     0.018 A 
+BRANCH  18  21
+ATOM     21  C8  PET     3      87.659 105.786 109.578  1.00  0.00     0.293 C 
+ATOM     22  O4  PET     3      87.236 104.691 109.996  1.00  0.00    -0.259 OA
+BRANCH  21  23
+ATOM     23  O3  PET     3      87.227 106.376 108.348  1.00  0.00    -0.318 OA
+BRANCH  23  24
+ATOM     24  C9  PET     3      86.183 107.462 108.317  1.00  0.00     0.174 C 
+ATOM     25  C10 PET     3      84.697 106.870 108.780  1.00  0.00     0.034 C 
+ENDBRANCH  23  24
+ENDBRANCH  21  23
+ENDBRANCH  18  21
+ENDBRANCH  13  15
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  26
+ATOM     26  C1  PET     2     100.314 110.041 110.048  1.00  0.00     0.293 C 
+ATOM     27  O2  PET     2     100.895 111.101 110.335  1.00  0.00    -0.259 OA
+BRANCH  26  28
+ATOM     28  O1  PET     2     100.737 109.154 109.022  1.00  0.00    -0.315 OA
+BRANCH  28  29
+ATOM     29  C10 PET     1     101.654 107.998 109.232  1.00  0.00     0.206 C 
+BRANCH  29  30
+ATOM     30  C9  PET     1     103.168 108.495 108.728  1.00  0.00     0.206 C 
+BRANCH  30  31
+ATOM     31  O3  PET     1     103.685 109.571 109.623  1.00  0.00    -0.315 OA
+BRANCH  31  32
+ATOM     32  C8  PET     1     104.260 109.291 110.903  1.00  0.00     0.293 C 
+ATOM     33  O4  PET     1     104.331 108.150 111.390  1.00  0.00    -0.259 OA
+BRANCH  32  34
+ATOM     34  C7  PET     1     104.790 110.651 111.593  1.00  0.00     0.039 A 
+ATOM     35  C3  PET     1     105.880 110.627 112.638  1.00  0.00     0.018 A 
+ATOM     36  C4  PET     1     106.350 111.925 113.266  1.00  0.00     0.019 A 
+ATOM     37  C2  PET     1     105.731 113.243 112.846  1.00  0.00     0.037 A 
+ATOM     38  C5  PET     1     104.640 113.260 111.797  1.00  0.00     0.019 A 
+ATOM     39  C6  PET     1     104.171 111.967 111.173  1.00  0.00     0.018 A 
+BRANCH  37  40
+ATOM     40  C1  PET     1     106.204 114.649 113.493  1.00  0.00     0.176 C 
+ATOM     41  O2  PET     1     106.799 114.752 114.588  1.00  0.00    -0.646 OA
+BRANCH  40  42
+ATOM     42  O1  PET     1     105.890 115.857 112.701  1.00  0.00    -0.773 OA
+ATOM     43  H11 PET     1     105.925 115.734 111.750  1.00  0.00     0.167 HD
+ENDBRANCH  40  42
+ENDBRANCH  37  40
+ENDBRANCH  32  34
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  29  30
+ENDBRANCH  28  29
+ENDBRANCH  26  28
+ENDBRANCH   1  26
+TORSDOF 19
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:      -8.5      3.750     15.052
+REMARK  19 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_2  and  C1_3 
+REMARK    2  A    between atoms: C1_3  and  C2_5 
+REMARK    3  A    between atoms: C7_10  and  C8_11 
+REMARK    4  A    between atoms: C8_11  and  O3_12 
+REMARK    5  A    between atoms: O3_12  and  C9_14 
+REMARK    6  A    between atoms: C9_14  and  C10_15 
+REMARK    7  A    between atoms: C10_15  and  O1_16 
+REMARK    8  A    between atoms: O1_16  and  C1_17 
+REMARK    9  A    between atoms: C1_17  and  C2_19 
+REMARK   10  A    between atoms: C7_24  and  C8_25 
+REMARK   11  A    between atoms: C8_25  and  O3_26 
+REMARK   12  A    between atoms: O3_26  and  C9_28 
+REMARK   13  A    between atoms: C9_28  and  C10_29 
+REMARK   14  A    between atoms: C10_29  and  O1_30 
+REMARK   15  A    between atoms: O1_30  and  C1_31 
+REMARK   16  A    between atoms: C1_31  and  C2_33 
+REMARK   17  A    between atoms: C7_38  and  C8_39 
+REMARK   18  A    between atoms: C8_39  and  O3_40 
+REMARK   19  A    between atoms: O3_40  and  C9_42 
+ROOT
+ATOM      1  C2  PET     2      91.655 106.055 110.921  1.00  0.00     0.039 A 
+ATOM      2  C3  PET     2      94.074 105.401 111.706  1.00  0.00     0.018 A 
+ATOM      3  C4  PET     2      92.803 105.064 110.959  1.00  0.00     0.018 A 
+ATOM      4  C5  PET     2      91.772 107.383 111.625  1.00  0.00     0.018 A 
+ATOM      5  C6  PET     2      93.041 107.719 112.372  1.00  0.00     0.018 A 
+ATOM      6  C7  PET     2      94.189 106.727 112.410  1.00  0.00     0.039 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C8  PET     2      95.524 107.134 113.222  1.00  0.00     0.293 C 
+ATOM      8  O4  PET     2      95.619 107.292 114.450  1.00  0.00    -0.259 OA
+BRANCH   7   9
+ATOM      9  O3  PET     2      96.599 107.295 112.309  1.00  0.00    -0.315 OA
+BRANCH   9  10
+ATOM     10  C9  PET     2      96.687 108.363 111.282  1.00  0.00     0.206 C 
+BRANCH  10  11
+ATOM     11  C10 PET     2      98.205 109.057 111.369  1.00  0.00     0.206 C 
+BRANCH  11  12
+ATOM     12  O1  PET     3      99.178 108.125 110.738  1.00  0.00    -0.315 OA
+BRANCH  12  13
+ATOM     13  C1  PET     3      99.990 108.464 109.621  1.00  0.00     0.293 C 
+ATOM     14  O2  PET     3      99.541 108.815 108.516  1.00  0.00    -0.259 OA
+BRANCH  13  15
+ATOM     15  C2  PET     3     101.549 108.316 110.013  1.00  0.00     0.039 A 
+ATOM     16  C4  PET     3     102.358 109.578 110.240  1.00  0.00     0.018 A 
+ATOM     17  C3  PET     3     103.821 109.486 110.603  1.00  0.00     0.018 A 
+ATOM     18  C7  PET     3     104.476 108.132 110.741  1.00  0.00     0.039 A 
+ATOM     19  C6  PET     3     103.666 106.870 110.516  1.00  0.00     0.018 A 
+ATOM     20  C5  PET     3     102.199 106.962 110.152  1.00  0.00     0.018 A 
+BRANCH  18  21
+ATOM     21  C8  PET     3     106.039 108.031 111.126  1.00  0.00     0.293 C 
+ATOM     22  O4  PET     3     106.749 108.981 111.506  1.00  0.00    -0.259 OA
+BRANCH  21  23
+ATOM     23  O3  PET     3     106.529 106.695 110.977  1.00  0.00    -0.318 OA
+BRANCH  23  24
+ATOM     24  C9  PET     3     107.893 106.414 110.401  1.00  0.00     0.174 C 
+ATOM     25  C10 PET     3     108.105 107.217 108.958  1.00  0.00     0.034 C 
+ENDBRANCH  23  24
+ENDBRANCH  21  23
+ENDBRANCH  18  21
+ENDBRANCH  13  15
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  26
+ATOM     26  C1  PET     2      90.312 105.661 110.119  1.00  0.00     0.293 C 
+ATOM     27  O2  PET     2      89.326 106.394 109.935  1.00  0.00    -0.259 OA
+BRANCH  26  28
+ATOM     28  O1  PET     2      90.417 104.330 109.634  1.00  0.00    -0.315 OA
+BRANCH  28  29
+ATOM     29  C10 PET     1      90.102 103.114 110.437  1.00  0.00     0.206 C 
+BRANCH  29  30
+ATOM     30  C9  PET     1      88.674 102.498 109.825  1.00  0.00     0.206 C 
+BRANCH  30  31
+ATOM     31  O3  PET     1      88.174 103.356 108.712  1.00  0.00    -0.315 OA
+BRANCH  31  32
+ATOM     32  C8  PET     1      87.866 102.829 107.419  1.00  0.00     0.293 C 
+ATOM     33  O4  PET     1      88.022 101.636 107.107  1.00  0.00    -0.259 OA
+BRANCH  32  34
+ATOM     34  C7  PET     1      87.297 103.993 106.455  1.00  0.00     0.039 A 
+ATOM     35  C3  PET     1      87.781 105.417 106.574  1.00  0.00     0.018 A 
+ATOM     36  C4  PET     1      87.221 106.483 105.652  1.00  0.00     0.019 A 
+ATOM     37  C2  PET     1      86.178 106.121 104.614  1.00  0.00     0.037 A 
+ATOM     38  C5  PET     1      85.698 104.691 104.498  1.00  0.00     0.019 A 
+ATOM     39  C6  PET     1      86.256 103.630 105.417  1.00  0.00     0.018 A 
+BRANCH  37  40
+ATOM     40  C1  PET     1      85.555 107.230 103.613  1.00  0.00     0.176 C 
+ATOM     41  O2  PET     1      84.334 107.490 103.528  1.00  0.00    -0.646 OA
+BRANCH  40  42
+ATOM     42  O1  PET     1      86.529 107.951 102.768  1.00  0.00    -0.773 OA
+ATOM     43  H11 PET     1      86.805 107.477 101.980  1.00  0.00     0.167 HD
+ENDBRANCH  40  42
+ENDBRANCH  37  40
+ENDBRANCH  32  34
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  29  30
+ENDBRANCH  28  29
+ENDBRANCH  26  28
+ENDBRANCH   1  26
+TORSDOF 19
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:      -8.5      3.928     14.949
+REMARK  19 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_2  and  C1_3 
+REMARK    2  A    between atoms: C1_3  and  C2_5 
+REMARK    3  A    between atoms: C7_10  and  C8_11 
+REMARK    4  A    between atoms: C8_11  and  O3_12 
+REMARK    5  A    between atoms: O3_12  and  C9_14 
+REMARK    6  A    between atoms: C9_14  and  C10_15 
+REMARK    7  A    between atoms: C10_15  and  O1_16 
+REMARK    8  A    between atoms: O1_16  and  C1_17 
+REMARK    9  A    between atoms: C1_17  and  C2_19 
+REMARK   10  A    between atoms: C7_24  and  C8_25 
+REMARK   11  A    between atoms: C8_25  and  O3_26 
+REMARK   12  A    between atoms: O3_26  and  C9_28 
+REMARK   13  A    between atoms: C9_28  and  C10_29 
+REMARK   14  A    between atoms: C10_29  and  O1_30 
+REMARK   15  A    between atoms: O1_30  and  C1_31 
+REMARK   16  A    between atoms: C1_31  and  C2_33 
+REMARK   17  A    between atoms: C7_38  and  C8_39 
+REMARK   18  A    between atoms: C8_39  and  O3_40 
+REMARK   19  A    between atoms: O3_40  and  C9_42 
+ROOT
+ATOM      1  C2  PET     2      89.969 103.037 111.784  1.00  0.00     0.039 A 
+ATOM      2  C3  PET     2      92.356 104.132 111.780  1.00  0.00     0.018 A 
+ATOM      3  C4  PET     2      91.240 103.424 112.516  1.00  0.00     0.018 A 
+ATOM      4  C5  PET     2      89.808 103.352 110.319  1.00  0.00     0.018 A 
+ATOM      5  C6  PET     2      90.922 104.059 109.584  1.00  0.00     0.018 A 
+ATOM      6  C7  PET     2      92.193 104.447 110.316  1.00  0.00     0.039 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C8  PET     2      93.353 105.201 109.485  1.00  0.00     0.293 C 
+ATOM      8  O4  PET     2      93.197 105.897 108.468  1.00  0.00    -0.259 OA
+BRANCH   7   9
+ATOM      9  O3  PET     2      94.610 104.946 110.094  1.00  0.00    -0.315 OA
+BRANCH   9  10
+ATOM     10  C9  PET     2      95.704 105.940 110.230  1.00  0.00     0.206 C 
+BRANCH  10  11
+ATOM     11  C10 PET     2      95.365 106.925 111.536  1.00  0.00     0.206 C 
+BRANCH  11  12
+ATOM     12  O1  PET     3      96.640 107.198 112.254  1.00  0.00    -0.315 OA
+BRANCH  12  13
+ATOM     13  C1  PET     3      97.113 108.506 112.558  1.00  0.00     0.293 C 
+ATOM     14  O2  PET     3      96.545 109.286 113.341  1.00  0.00    -0.259 OA
+BRANCH  13  15
+ATOM     15  C2  PET     3      98.470 108.800 111.734  1.00  0.00     0.039 A 
+ATOM     16  C4  PET     3      99.130 107.651 110.998  1.00  0.00     0.018 A 
+ATOM     17  C3  PET     3     100.403 107.880 110.220  1.00  0.00     0.018 A 
+ATOM     18  C7  PET     3     101.018 109.259 110.177  1.00  0.00     0.039 A 
+ATOM     19  C6  PET     3     100.357 110.408 110.912  1.00  0.00     0.018 A 
+ATOM     20  C5  PET     3      99.080 110.178 111.692  1.00  0.00     0.018 A 
+BRANCH  18  21
+ATOM     21  C8  PET     3     102.380 109.505 109.349  1.00  0.00     0.293 C 
+ATOM     22  O4  PET     3     102.937 110.608 109.193  1.00  0.00    -0.259 OA
+BRANCH  21  23
+ATOM     23  O3  PET     3     102.886 108.285 108.800  1.00  0.00    -0.318 OA
+BRANCH  23  24
+ATOM     24  C9  PET     3     104.129 107.629 109.344  1.00  0.00     0.174 C 
+ATOM     25  C10 PET     3     103.740 106.471 110.477  1.00  0.00     0.034 C 
+ENDBRANCH  23  24
+ENDBRANCH  21  23
+ENDBRANCH  18  21
+ENDBRANCH  13  15
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  26
+ATOM     26  C1  PET     2      88.798 102.288 112.602  1.00  0.00     0.293 C 
+ATOM     27  O2  PET     2      88.733 102.158 113.836  1.00  0.00    -0.259 OA
+BRANCH  26  28
+ATOM     28  O1  PET     2      87.823 101.792 111.695  1.00  0.00    -0.315 OA
+BRANCH  28  29
+ATOM     29  C10 PET     1      86.532 102.473 111.392  1.00  0.00     0.206 C 
+BRANCH  29  30
+ATOM     30  C9  PET     1      86.199 102.164 109.783  1.00  0.00     0.206 C 
+BRANCH  30  31
+ATOM     31  O3  PET     1      87.132 102.930 108.905  1.00  0.00    -0.315 OA
+BRANCH  31  32
+ATOM     32  C8  PET     1      87.123 102.798 107.481  1.00  0.00     0.293 C 
+ATOM     33  O4  PET     1      87.425 101.750 106.885  1.00  0.00    -0.259 OA
+BRANCH  32  34
+ATOM     34  C7  PET     1      86.668 104.184 106.789  1.00  0.00     0.039 A 
+ATOM     35  C3  PET     1      86.465 105.439 107.602  1.00  0.00     0.018 A 
+ATOM     36  C4  PET     1      86.036 106.721 106.916  1.00  0.00     0.019 A 
+ATOM     37  C2  PET     1      85.811 106.745 105.418  1.00  0.00     0.037 A 
+ATOM     38  C5  PET     1      86.017 105.484 104.607  1.00  0.00     0.019 A 
+ATOM     39  C6  PET     1      86.444 104.207 105.291  1.00  0.00     0.018 A 
+BRANCH  37  40
+ATOM     40  C1  PET     1      85.350 108.092 104.648  1.00  0.00     0.176 C 
+ATOM     41  O2  PET     1      84.675 109.004 105.175  1.00  0.00    -0.646 OA
+BRANCH  40  42
+ATOM     42  O1  PET     1      85.779 108.205 103.238  1.00  0.00    -0.773 OA
+ATOM     43  H11 PET     1      85.976 109.098 102.949  1.00  0.00     0.167 HD
+ENDBRANCH  40  42
+ENDBRANCH  37  40
+ENDBRANCH  32  34
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  29  30
+ENDBRANCH  28  29
+ENDBRANCH  26  28
+ENDBRANCH   1  26
+TORSDOF 19
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:      -8.5      3.321      8.842
+REMARK  19 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_2  and  C1_3 
+REMARK    2  A    between atoms: C1_3  and  C2_5 
+REMARK    3  A    between atoms: C7_10  and  C8_11 
+REMARK    4  A    between atoms: C8_11  and  O3_12 
+REMARK    5  A    between atoms: O3_12  and  C9_14 
+REMARK    6  A    between atoms: C9_14  and  C10_15 
+REMARK    7  A    between atoms: C10_15  and  O1_16 
+REMARK    8  A    between atoms: O1_16  and  C1_17 
+REMARK    9  A    between atoms: C1_17  and  C2_19 
+REMARK   10  A    between atoms: C7_24  and  C8_25 
+REMARK   11  A    between atoms: C8_25  and  O3_26 
+REMARK   12  A    between atoms: O3_26  and  C9_28 
+REMARK   13  A    between atoms: C9_28  and  C10_29 
+REMARK   14  A    between atoms: C10_29  and  O1_30 
+REMARK   15  A    between atoms: O1_30  and  C1_31 
+REMARK   16  A    between atoms: C1_31  and  C2_33 
+REMARK   17  A    between atoms: C7_38  and  C8_39 
+REMARK   18  A    between atoms: C8_39  and  O3_40 
+REMARK   19  A    between atoms: O3_40  and  C9_42 
+ROOT
+ATOM      1  C2  PET     2      91.425 104.277 109.986  1.00  0.00     0.039 A 
+ATOM      2  C3  PET     2      89.307 102.837 109.410  1.00  0.00     0.018 A 
+ATOM      3  C4  PET     2      90.593 103.024 110.183  1.00  0.00     0.018 A 
+ATOM      4  C5  PET     2      90.977 105.346 109.023  1.00  0.00     0.018 A 
+ATOM      5  C6  PET     2      89.692 105.160 108.251  1.00  0.00     0.018 A 
+ATOM      6  C7  PET     2      88.860 103.906 108.447  1.00  0.00     0.039 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C8  PET     2      87.496 103.754 107.598  1.00  0.00     0.293 C 
+ATOM      8  O4  PET     2      86.955 102.690 107.257  1.00  0.00    -0.259 OA
+BRANCH   7   9
+ATOM      9  O3  PET     2      86.992 105.044 107.283  1.00  0.00    -0.315 OA
+BRANCH   9  10
+ATOM     10  C9  PET     2      85.885 105.721 108.003  1.00  0.00     0.206 C 
+BRANCH  10  11
+ATOM     11  C10 PET     2      85.695 107.253 107.361  1.00  0.00     0.206 C 
+BRANCH  11  12
+ATOM     12  O1  PET     3      86.150 108.240 108.376  1.00  0.00    -0.315 OA
+BRANCH  12  13
+ATOM     13  C1  PET     3      85.940 108.092 109.776  1.00  0.00     0.293 C 
+ATOM     14  O2  PET     3      84.819 108.094 110.314  1.00  0.00    -0.259 OA
+BRANCH  13  15
+ATOM     15  C2  PET     3      87.359 107.930 110.528  1.00  0.00     0.039 A 
+ATOM     16  C4  PET     3      88.272 109.138 110.612  1.00  0.00     0.018 A 
+ATOM     17  C3  PET     3      89.611 109.030 111.301  1.00  0.00     0.018 A 
+ATOM     18  C7  PET     3      90.038 107.714 111.907  1.00  0.00     0.039 A 
+ATOM     19  C6  PET     3      89.125 106.507 111.825  1.00  0.00     0.018 A 
+ATOM     20  C5  PET     3      87.782 106.616 111.134  1.00  0.00     0.018 A 
+BRANCH  18  21
+ATOM     21  C8  PET     3      91.470 107.596 112.641  1.00  0.00     0.293 C 
+ATOM     22  O4  PET     3      91.722 106.856 113.611  1.00  0.00    -0.259 OA
+BRANCH  21  23
+ATOM     23  O3  PET     3      92.439 108.459 112.040  1.00  0.00    -0.318 OA
+BRANCH  23  24
+ATOM     24  C9  PET     3      92.800 109.789 112.650  1.00  0.00     0.174 C 
+ATOM     25  C10 PET     3      93.867 109.592 113.913  1.00  0.00     0.034 C 
+ENDBRANCH  23  24
+ENDBRANCH  21  23
+ENDBRANCH  18  21
+ENDBRANCH  13  15
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  26
+ATOM     26  C1  PET     2      92.795 104.441 110.823  1.00  0.00     0.293 C 
+ATOM     27  O2  PET     2      93.233 103.648 111.674  1.00  0.00    -0.259 OA
+BRANCH  26  28
+ATOM     28  O1  PET     2      93.450 105.642 110.439  1.00  0.00    -0.315 OA
+BRANCH  28  29
+ATOM     29  C10 PET     1      94.927 105.790 110.309  1.00  0.00     0.206 C 
+BRANCH  29  30
+ATOM     30  C9  PET     1      95.441 106.630 111.661  1.00  0.00     0.206 C 
+BRANCH  30  31
+ATOM     31  O3  PET     1      96.435 107.673 111.276  1.00  0.00    -0.315 OA
+BRANCH  31  32
+ATOM     32  C8  PET     1      97.326 108.268 112.223  1.00  0.00     0.293 C 
+ATOM     33  O4  PET     1      97.035 108.455 113.417  1.00  0.00    -0.259 OA
+BRANCH  32  34
+ATOM     34  C7  PET     1      98.730 108.643 111.520  1.00  0.00     0.039 A 
+ATOM     35  C3  PET     1      99.613 107.579 110.913  1.00  0.00     0.018 A 
+ATOM     36  C4  PET     1     100.926 107.970 110.263  1.00  0.00     0.019 A 
+ATOM     37  C2  PET     1     101.352 109.424 110.221  1.00  0.00     0.037 A 
+ATOM     38  C5  PET     1     100.462 110.486 110.830  1.00  0.00     0.019 A 
+ATOM     39  C6  PET     1      99.155 110.096 111.478  1.00  0.00     0.018 A 
+BRANCH  37  40
+ATOM     40  C1  PET     1     102.747 109.882 109.539  1.00  0.00     0.176 C 
+ATOM     41  O2  PET     1     103.392 110.898 109.876  1.00  0.00    -0.646 OA
+BRANCH  40  42
+ATOM     42  O1  PET     1     103.246 109.010 108.453  1.00  0.00    -0.773 OA
+ATOM     43  H11 PET     1     104.134 108.672 108.588  1.00  0.00     0.167 HD
+ENDBRANCH  40  42
+ENDBRANCH  37  40
+ENDBRANCH  32  34
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  29  30
+ENDBRANCH  28  29
+ENDBRANCH  26  28
+ENDBRANCH   1  26
+TORSDOF 19
+ENDMDL
+MODEL 10
+REMARK VINA RESULT:      -8.5      3.981      9.010
+REMARK  19 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_2  and  C1_3 
+REMARK    2  A    between atoms: C1_3  and  C2_5 
+REMARK    3  A    between atoms: C7_10  and  C8_11 
+REMARK    4  A    between atoms: C8_11  and  O3_12 
+REMARK    5  A    between atoms: O3_12  and  C9_14 
+REMARK    6  A    between atoms: C9_14  and  C10_15 
+REMARK    7  A    between atoms: C10_15  and  O1_16 
+REMARK    8  A    between atoms: O1_16  and  C1_17 
+REMARK    9  A    between atoms: C1_17  and  C2_19 
+REMARK   10  A    between atoms: C7_24  and  C8_25 
+REMARK   11  A    between atoms: C8_25  and  O3_26 
+REMARK   12  A    between atoms: O3_26  and  C9_28 
+REMARK   13  A    between atoms: C9_28  and  C10_29 
+REMARK   14  A    between atoms: C10_29  and  O1_30 
+REMARK   15  A    between atoms: O1_30  and  C1_31 
+REMARK   16  A    between atoms: C1_31  and  C2_33 
+REMARK   17  A    between atoms: C7_38  and  C8_39 
+REMARK   18  A    between atoms: C8_39  and  O3_40 
+REMARK   19  A    between atoms: O3_40  and  C9_42 
+ROOT
+ATOM      1  C2  PET     2      91.827 105.862 109.512  1.00  0.00     0.039 A 
+ATOM      2  C3  PET     2      89.462 104.846 110.027  1.00  0.00     0.018 A 
+ATOM      3  C4  PET     2      90.853 104.701 109.451  1.00  0.00     0.018 A 
+ATOM      4  C5  PET     2      91.420 107.166 110.149  1.00  0.00     0.018 A 
+ATOM      5  C6  PET     2      90.031 107.310 110.725  1.00  0.00     0.018 A 
+ATOM      6  C7  PET     2      89.056 106.149 110.663  1.00  0.00     0.039 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C8  PET     2      87.583 106.355 111.292  1.00  0.00     0.293 C 
+ATOM      8  O4  PET     2      86.765 107.235 110.978  1.00  0.00    -0.259 OA
+BRANCH   7   9
+ATOM      9  O3  PET     2      87.353 105.365 112.283  1.00  0.00    -0.315 OA
+BRANCH   9  10
+ATOM     10  C9  PET     2      86.102 104.576 112.419  1.00  0.00     0.206 C 
+BRANCH  10  11
+ATOM     11  C10 PET     2      86.491 103.070 113.030  1.00  0.00     0.206 C 
+BRANCH  11  12
+ATOM     12  O1  PET     3      86.250 102.061 111.963  1.00  0.00    -0.315 OA
+BRANCH  12  13
+ATOM     13  C1  PET     3      87.273 101.540 111.121  1.00  0.00     0.293 C 
+ATOM     14  O2  PET     3      88.177 100.783 111.513  1.00  0.00    -0.259 OA
+BRANCH  13  15
+ATOM     15  C2  PET     3      87.070 102.084 109.615  1.00  0.00     0.039 A 
+ATOM     16  C4  PET     3      88.227 101.960 108.642  1.00  0.00     0.018 A 
+ATOM     17  C3  PET     3      88.083 102.461 107.225  1.00  0.00     0.018 A 
+ATOM     18  C7  PET     3      86.782 103.085 106.779  1.00  0.00     0.039 A 
+ATOM     19  C6  PET     3      85.625 103.207 107.750  1.00  0.00     0.018 A 
+ATOM     20  C5  PET     3      85.769 102.704 109.172  1.00  0.00     0.018 A 
+BRANCH  18  21
+ATOM     21  C8  PET     3      86.628 103.624 105.266  1.00  0.00     0.293 C 
+ATOM     22  O4  PET     3      87.117 103.083 104.256  1.00  0.00    -0.259 OA
+BRANCH  21  23
+ATOM     23  O3  PET     3      85.847 104.822 105.215  1.00  0.00    -0.318 OA
+BRANCH  23  24
+ATOM     24  C9  PET     3      86.439 106.166 105.554  1.00  0.00     0.174 C 
+ATOM     25  C10 PET     3      87.141 106.860 104.213  1.00  0.00     0.034 C 
+ENDBRANCH  23  24
+ENDBRANCH  21  23
+ENDBRANCH  18  21
+ENDBRANCH  13  15
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  26
+ATOM     26  C1  PET     2      93.301 105.674 108.883  1.00  0.00     0.293 C 
+ATOM     27  O2  PET     2      93.565 105.207 107.762  1.00  0.00    -0.259 OA
+BRANCH  26  28
+ATOM     28  O1  PET     2      94.278 106.134 109.806  1.00  0.00    -0.315 OA
+BRANCH  28  29
+ATOM     29  C10 PET     1      94.682 105.401 111.039  1.00  0.00     0.206 C 
+BRANCH  29  30
+ATOM     30  C9  PET     1      94.405 106.439 112.320  1.00  0.00     0.206 C 
+BRANCH  30  31
+ATOM     31  O3  PET     1      94.817 107.827 111.961  1.00  0.00    -0.315 OA
+BRANCH  31  32
+ATOM     32  C8  PET     1      95.830 108.534 112.680  1.00  0.00     0.293 C 
+ATOM     33  O4  PET     1      95.681 108.963 113.837  1.00  0.00    -0.259 OA
+BRANCH  32  34
+ATOM     34  C7  PET     1      97.163 108.680 111.781  1.00  0.00     0.039 A 
+ATOM     35  C3  PET     1      97.314 107.940 110.474  1.00  0.00     0.018 A 
+ATOM     36  C4  PET     1      98.582 108.101 109.658  1.00  0.00     0.019 A 
+ATOM     37  C2  PET     1      99.695 109.004 110.151  1.00  0.00     0.037 A 
+ATOM     38  C5  PET     1      99.537 109.745 111.460  1.00  0.00     0.019 A 
+ATOM     39  C6  PET     1      98.275 109.583 112.273  1.00  0.00     0.018 A 
+BRANCH  37  40
+ATOM     40  C1  PET     1     101.064 109.201 109.310  1.00  0.00     0.176 C 
+ATOM     41  O2  PET     1     101.963 110.016 109.614  1.00  0.00    -0.646 OA
+BRANCH  40  42
+ATOM     42  O1  PET     1     101.214 108.341 108.117  1.00  0.00    -0.773 OA
+ATOM     43  H11 PET     1     100.394 108.146 107.658  1.00  0.00     0.167 HD
+ENDBRANCH  40  42
+ENDBRANCH  37  40
+ENDBRANCH  32  34
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  29  30
+ENDBRANCH  28  29
+ENDBRANCH  26  28
+ENDBRANCH   1  26
+TORSDOF 19
+ENDMDL
+MODEL 11
+REMARK VINA RESULT:      -8.4      3.708     15.094
+REMARK  19 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_2  and  C1_3 
+REMARK    2  A    between atoms: C1_3  and  C2_5 
+REMARK    3  A    between atoms: C7_10  and  C8_11 
+REMARK    4  A    between atoms: C8_11  and  O3_12 
+REMARK    5  A    between atoms: O3_12  and  C9_14 
+REMARK    6  A    between atoms: C9_14  and  C10_15 
+REMARK    7  A    between atoms: C10_15  and  O1_16 
+REMARK    8  A    between atoms: O1_16  and  C1_17 
+REMARK    9  A    between atoms: C1_17  and  C2_19 
+REMARK   10  A    between atoms: C7_24  and  C8_25 
+REMARK   11  A    between atoms: C8_25  and  O3_26 
+REMARK   12  A    between atoms: O3_26  and  C9_28 
+REMARK   13  A    between atoms: C9_28  and  C10_29 
+REMARK   14  A    between atoms: C10_29  and  O1_30 
+REMARK   15  A    between atoms: O1_30  and  C1_31 
+REMARK   16  A    between atoms: C1_31  and  C2_33 
+REMARK   17  A    between atoms: C7_38  and  C8_39 
+REMARK   18  A    between atoms: C8_39  and  O3_40 
+REMARK   19  A    between atoms: O3_40  and  C9_42 
+ROOT
+ATOM      1  C2  PET     2      91.678 106.069 110.899  1.00  0.00     0.039 A 
+ATOM      2  C3  PET     2      94.084 105.379 111.693  1.00  0.00     0.018 A 
+ATOM      3  C4  PET     2      92.793 105.043 110.980  1.00  0.00     0.018 A 
+ATOM      4  C5  PET     2      91.848 107.429 111.525  1.00  0.00     0.018 A 
+ATOM      5  C6  PET     2      93.137 107.764 112.237  1.00  0.00     0.018 A 
+ATOM      6  C7  PET     2      94.252 106.738 112.319  1.00  0.00     0.039 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C8  PET     2      95.610 107.145 113.092  1.00  0.00     0.293 C 
+ATOM      8  O4  PET     2      95.710 107.455 114.290  1.00  0.00    -0.259 OA
+BRANCH   7   9
+ATOM      9  O3  PET     2      96.699 107.102 112.183  1.00  0.00    -0.315 OA
+BRANCH   9  10
+ATOM     10  C9  PET     2      96.758 107.836 110.894  1.00  0.00     0.206 C 
+BRANCH  10  11
+ATOM     11  C10 PET     2      98.108 108.821 110.906  1.00  0.00     0.206 C 
+BRANCH  11  12
+ATOM     12  O1  PET     3      99.305 107.969 110.671  1.00  0.00    -0.315 OA
+BRANCH  12  13
+ATOM     13  C1  PET     3     100.218 108.165 109.597  1.00  0.00     0.293 C 
+ATOM     14  O2  PET     3      99.977 107.864 108.416  1.00  0.00    -0.259 OA
+BRANCH  13  15
+ATOM     15  C2  PET     3     101.585 108.820 110.155  1.00  0.00     0.039 A 
+ATOM     16  C4  PET     3     102.838 107.967 110.171  1.00  0.00     0.018 A 
+ATOM     17  C3  PET     3     104.136 108.538 110.689  1.00  0.00     0.018 A 
+ATOM     18  C7  PET     3     104.183 109.961 111.192  1.00  0.00     0.039 A 
+ATOM     19  C6  PET     3     102.930 110.814 111.174  1.00  0.00     0.018 A 
+ATOM     20  C5  PET     3     101.628 110.242 110.653  1.00  0.00     0.018 A 
+BRANCH  18  21
+ATOM     21  C8  PET     3     105.568 110.572 111.749  1.00  0.00     0.293 C 
+ATOM     22  O4  PET     3     106.699 110.091 111.547  1.00  0.00    -0.259 OA
+BRANCH  21  23
+ATOM     23  O3  PET     3     105.345 111.755 112.521  1.00  0.00    -0.318 OA
+BRANCH  23  24
+ATOM     24  C9  PET     3     105.581 111.784 114.009  1.00  0.00     0.174 C 
+ATOM     25  C10 PET     3     104.986 110.407 114.732  1.00  0.00     0.034 C 
+ENDBRANCH  23  24
+ENDBRANCH  21  23
+ENDBRANCH  18  21
+ENDBRANCH  13  15
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  26
+ATOM     26  C1  PET     2      90.313 105.675 110.135  1.00  0.00     0.293 C 
+ATOM     27  O2  PET     2      89.326 106.412 109.972  1.00  0.00    -0.259 OA
+BRANCH  26  28
+ATOM     28  O1  PET     2      90.399 104.340 109.658  1.00  0.00    -0.315 OA
+BRANCH  28  29
+ATOM     29  C10 PET     1      90.069 103.133 110.468  1.00  0.00     0.206 C 
+BRANCH  29  30
+ATOM     30  C9  PET     1      88.639 102.524 109.851  1.00  0.00     0.206 C 
+BRANCH  30  31
+ATOM     31  O3  PET     1      88.152 103.380 108.731  1.00  0.00    -0.315 OA
+BRANCH  31  32
+ATOM     32  C8  PET     1      87.867 102.852 107.433  1.00  0.00     0.293 C 
+ATOM     33  O4  PET     1      88.033 101.660 107.123  1.00  0.00    -0.259 OA
+BRANCH  32  34
+ATOM     34  C7  PET     1      87.308 104.013 106.460  1.00  0.00     0.039 A 
+ATOM     35  C3  PET     1      87.823 105.429 106.551  1.00  0.00     0.018 A 
+ATOM     36  C4  PET     1      87.272 106.493 105.622  1.00  0.00     0.019 A 
+ATOM     37  C2  PET     1      86.206 106.137 104.604  1.00  0.00     0.037 A 
+ATOM     38  C5  PET     1      85.695 104.716 104.517  1.00  0.00     0.019 A 
+ATOM     39  C6  PET     1      86.244 103.657 105.443  1.00  0.00     0.018 A 
+BRANCH  37  40
+ATOM     40  C1  PET     1      85.591 107.244 103.596  1.00  0.00     0.176 C 
+ATOM     41  O2  PET     1      84.374 107.521 103.517  1.00  0.00    -0.646 OA
+BRANCH  40  42
+ATOM     42  O1  PET     1      86.569 107.943 102.735  1.00  0.00    -0.773 OA
+ATOM     43  H11 PET     1      86.832 107.457 101.951  1.00  0.00     0.167 HD
+ENDBRANCH  40  42
+ENDBRANCH  37  40
+ENDBRANCH  32  34
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  29  30
+ENDBRANCH  28  29
+ENDBRANCH  26  28
+ENDBRANCH   1  26
+TORSDOF 19
+ENDMDL
+MODEL 12
+REMARK VINA RESULT:      -8.4      3.531     14.560
+REMARK  19 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_2  and  C1_3 
+REMARK    2  A    between atoms: C1_3  and  C2_5 
+REMARK    3  A    between atoms: C7_10  and  C8_11 
+REMARK    4  A    between atoms: C8_11  and  O3_12 
+REMARK    5  A    between atoms: O3_12  and  C9_14 
+REMARK    6  A    between atoms: C9_14  and  C10_15 
+REMARK    7  A    between atoms: C10_15  and  O1_16 
+REMARK    8  A    between atoms: O1_16  and  C1_17 
+REMARK    9  A    between atoms: C1_17  and  C2_19 
+REMARK   10  A    between atoms: C7_24  and  C8_25 
+REMARK   11  A    between atoms: C8_25  and  O3_26 
+REMARK   12  A    between atoms: O3_26  and  C9_28 
+REMARK   13  A    between atoms: C9_28  and  C10_29 
+REMARK   14  A    between atoms: C10_29  and  O1_30 
+REMARK   15  A    between atoms: O1_30  and  C1_31 
+REMARK   16  A    between atoms: C1_31  and  C2_33 
+REMARK   17  A    between atoms: C7_38  and  C8_39 
+REMARK   18  A    between atoms: C8_39  and  O3_40 
+REMARK   19  A    between atoms: O3_40  and  C9_42 
+ROOT
+ATOM      1  C2  PET     2      90.622 104.676 111.563  1.00  0.00     0.039 A 
+ATOM      2  C3  PET     2      92.122 106.254 110.095  1.00  0.00     0.018 A 
+ATOM      3  C4  PET     2      90.845 106.005 110.866  1.00  0.00     0.018 A 
+ATOM      4  C5  PET     2      91.671 103.596 111.496  1.00  0.00     0.018 A 
+ATOM      5  C6  PET     2      92.946 103.845 110.726  1.00  0.00     0.018 A 
+ATOM      6  C7  PET     2      93.169 105.174 110.028  1.00  0.00     0.039 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C8  PET     2      94.549 105.390 109.219  1.00  0.00     0.293 C 
+ATOM      8  O4  PET     2      94.866 104.849 108.147  1.00  0.00    -0.259 OA
+BRANCH   7   9
+ATOM      9  O3  PET     2      95.371 106.305 109.927  1.00  0.00    -0.315 OA
+BRANCH   9  10
+ATOM     10  C9  PET     2      95.311 106.541 111.391  1.00  0.00     0.206 C 
+BRANCH  10  11
+ATOM     11  C10 PET     2      96.216 107.902 111.745  1.00  0.00     0.206 C 
+BRANCH  11  12
+ATOM     12  O1  PET     3      97.591 107.693 111.217  1.00  0.00    -0.315 OA
+BRANCH  12  13
+ATOM     13  C1  PET     3      98.130 108.402 110.107  1.00  0.00     0.293 C 
+ATOM     14  O2  PET     3      97.458 109.130 109.356  1.00  0.00    -0.259 OA
+BRANCH  13  15
+ATOM     15  C2  PET     3      99.712 108.107 109.985  1.00  0.00     0.039 A 
+ATOM     16  C4  PET     3     100.485 108.773 108.863  1.00  0.00     0.018 A 
+ATOM     17  C3  PET     3     101.966 108.521 108.710  1.00  0.00     0.018 A 
+ATOM     18  C7  PET     3     102.675 107.604 109.677  1.00  0.00     0.039 A 
+ATOM     19  C6  PET     3     101.902 106.940 110.800  1.00  0.00     0.018 A 
+ATOM     20  C5  PET     3     100.418 107.193 110.955  1.00  0.00     0.018 A 
+BRANCH  18  21
+ATOM     21  C8  PET     3     104.256 107.330 109.512  1.00  0.00     0.293 C 
+ATOM     22  O4  PET     3     104.937 107.627 108.513  1.00  0.00    -0.259 OA
+BRANCH  21  23
+ATOM     23  O3  PET     3     104.800 106.691 110.671  1.00  0.00    -0.318 OA
+BRANCH  23  24
+ATOM     24  C9  PET     3     106.068 107.181 111.322  1.00  0.00     0.174 C 
+ATOM     25  C10 PET     3     106.687 106.029 112.354  1.00  0.00     0.034 C 
+ENDBRANCH  23  24
+ENDBRANCH  21  23
+ENDBRANCH  18  21
+ENDBRANCH  13  15
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  26
+ATOM     26  C1  PET     2      89.246 104.442 112.371  1.00  0.00     0.293 C 
+ATOM     27  O2  PET     2      89.025 104.763 113.551  1.00  0.00    -0.259 OA
+BRANCH  26  28
+ATOM     28  O1  PET     2      88.295 103.811 111.525  1.00  0.00    -0.315 OA
+BRANCH  28  29
+ATOM     29  C10 PET     1      87.669 102.487 111.803  1.00  0.00     0.206 C 
+BRANCH  29  30
+ATOM     30  C9  PET     1      88.544 101.356 110.938  1.00  0.00     0.206 C 
+BRANCH  30  31
+ATOM     31  O3  PET     1      89.328 102.023 109.858  1.00  0.00    -0.315 OA
+BRANCH  31  32
+ATOM     32  C8  PET     1      89.275 101.591 108.496  1.00  0.00     0.293 C 
+ATOM     33  O4  PET     1      89.755 100.517 108.096  1.00  0.00    -0.259 OA
+BRANCH  32  34
+ATOM     34  C7  PET     1      88.510 102.684 107.586  1.00  0.00     0.039 A 
+ATOM     35  C3  PET     1      88.505 104.147 107.955  1.00  0.00     0.018 A 
+ATOM     36  C4  PET     1      87.774 105.144 107.076  1.00  0.00     0.019 A 
+ATOM     37  C2  PET     1      87.051 104.673 105.830  1.00  0.00     0.037 A 
+ATOM     38  C5  PET     1      87.061 103.205 105.465  1.00  0.00     0.019 A 
+ATOM     39  C6  PET     1      87.788 102.213 106.340  1.00  0.00     0.018 A 
+BRANCH  37  40
+ATOM     40  C1  PET     1      86.258 105.705 104.867  1.00  0.00     0.176 C 
+ATOM     41  O2  PET     1      85.259 105.396 104.181  1.00  0.00    -0.646 OA
+BRANCH  40  42
+ATOM     42  O1  PET     1      86.787 107.085 104.832  1.00  0.00    -0.773 OA
+ATOM     43  H11 PET     1      86.352 107.696 105.431  1.00  0.00     0.167 HD
+ENDBRANCH  40  42
+ENDBRANCH  37  40
+ENDBRANCH  32  34
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  29  30
+ENDBRANCH  28  29
+ENDBRANCH  26  28
+ENDBRANCH   1  26
+TORSDOF 19
+ENDMDL
+MODEL 13
+REMARK VINA RESULT:      -8.4      1.524      2.251
+REMARK  19 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_2  and  C1_3 
+REMARK    2  A    between atoms: C1_3  and  C2_5 
+REMARK    3  A    between atoms: C7_10  and  C8_11 
+REMARK    4  A    between atoms: C8_11  and  O3_12 
+REMARK    5  A    between atoms: O3_12  and  C9_14 
+REMARK    6  A    between atoms: C9_14  and  C10_15 
+REMARK    7  A    between atoms: C10_15  and  O1_16 
+REMARK    8  A    between atoms: O1_16  and  C1_17 
+REMARK    9  A    between atoms: C1_17  and  C2_19 
+REMARK   10  A    between atoms: C7_24  and  C8_25 
+REMARK   11  A    between atoms: C8_25  and  O3_26 
+REMARK   12  A    between atoms: O3_26  and  C9_28 
+REMARK   13  A    between atoms: C9_28  and  C10_29 
+REMARK   14  A    between atoms: C10_29  and  O1_30 
+REMARK   15  A    between atoms: O1_30  and  C1_31 
+REMARK   16  A    between atoms: C1_31  and  C2_33 
+REMARK   17  A    between atoms: C7_38  and  C8_39 
+REMARK   18  A    between atoms: C8_39  and  O3_40 
+REMARK   19  A    between atoms: O3_40  and  C9_42 
+ROOT
+ATOM      1  C2  PET     2      99.422 109.370 110.512  1.00  0.00     0.039 A 
+ATOM      2  C3  PET     2      97.264 107.873 110.489  1.00  0.00     0.018 A 
+ATOM      3  C4  PET     2      98.503 108.397 109.797  1.00  0.00     0.018 A 
+ATOM      4  C5  PET     2      99.110 109.820 111.916  1.00  0.00     0.018 A 
+ATOM      5  C6  PET     2      97.873 109.297 112.607  1.00  0.00     0.018 A 
+ATOM      6  C7  PET     2      96.954 108.325 111.892  1.00  0.00     0.039 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C8  PET     2      95.644 107.796 112.674  1.00  0.00     0.293 C 
+ATOM      8  O4  PET     2      94.905 106.861 112.324  1.00  0.00    -0.259 OA
+BRANCH   7   9
+ATOM      9  O3  PET     2      95.450 108.574 113.845  1.00  0.00    -0.315 OA
+BRANCH   9  10
+ATOM     10  C9  PET     2      94.469 109.681 113.976  1.00  0.00     0.206 C 
+BRANCH  10  11
+ATOM     11  C10 PET     2      93.236 109.179 114.986  1.00  0.00     0.206 C 
+BRANCH  11  12
+ATOM     12  O1  PET     3      92.209 108.492 114.157  1.00  0.00    -0.315 OA
+BRANCH  12  13
+ATOM     13  C1  PET     3      91.978 108.780 112.782  1.00  0.00     0.293 C 
+ATOM     14  O2  PET     3      92.151 109.898 112.269  1.00  0.00    -0.259 OA
+BRANCH  13  15
+ATOM     15  C2  PET     3      91.463 107.451 112.025  1.00  0.00     0.039 A 
+ATOM     16  C4  PET     3      91.175 106.215 112.854  1.00  0.00     0.018 A 
+ATOM     17  C3  PET     3      90.697 104.948 112.185  1.00  0.00     0.018 A 
+ATOM     18  C7  PET     3      90.505 104.917 110.688  1.00  0.00     0.039 A 
+ATOM     19  C6  PET     3      90.790 106.153 109.859  1.00  0.00     0.018 A 
+ATOM     20  C5  PET     3      91.270 107.424 110.530  1.00  0.00     0.018 A 
+BRANCH  18  21
+ATOM     21  C8  PET     3      89.997 103.564 109.971  1.00  0.00     0.293 C 
+ATOM     22  O4  PET     3      90.041 103.337 108.747  1.00  0.00    -0.259 OA
+BRANCH  21  23
+ATOM     23  O3  PET     3      89.475 102.632 110.923  1.00  0.00    -0.318 OA
+BRANCH  23  24
+ATOM     24  C9  PET     3      88.762 101.376 110.492  1.00  0.00     0.174 C 
+ATOM     25  C10 PET     3      87.349 101.172 111.349  1.00  0.00     0.034 C 
+ENDBRANCH  23  24
+ENDBRANCH  21  23
+ENDBRANCH  18  21
+ENDBRANCH  13  15
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  26
+ATOM     26  C1  PET     2     100.731 109.912 109.742  1.00  0.00     0.293 C 
+ATOM     27  O2  PET     2     101.271 111.020 109.904  1.00  0.00    -0.259 OA
+BRANCH  26  28
+ATOM     28  O1  PET     2     101.198 108.923 108.836  1.00  0.00    -0.315 OA
+BRANCH  28  29
+ATOM     29  C10 PET     1     101.970 107.712 109.236  1.00  0.00     0.206 C 
+BRANCH  29  30
+ATOM     30  C9  PET     1     103.582 108.066 108.967  1.00  0.00     0.206 C 
+BRANCH  30  31
+ATOM     31  O3  PET     1     103.996 109.245 109.781  1.00  0.00    -0.315 OA
+BRANCH  31  32
+ATOM     32  C8  PET     1     104.419 109.125 111.142  1.00  0.00     0.293 C 
+ATOM     33  O4  PET     1     104.423 108.052 111.769  1.00  0.00    -0.259 OA
+BRANCH  32  34
+ATOM     34  C7  PET     1     104.880 110.561 111.719  1.00  0.00     0.039 A 
+ATOM     35  C3  PET     1     105.880 110.670 112.845  1.00  0.00     0.018 A 
+ATOM     36  C4  PET     1     106.287 112.036 113.361  1.00  0.00     0.019 A 
+ATOM     37  C2  PET     1     105.695 113.290 112.750  1.00  0.00     0.037 A 
+ATOM     38  C5  PET     1     104.694 113.174 111.620  1.00  0.00     0.019 A 
+ATOM     39  C6  PET     1     104.288 111.813 111.107  1.00  0.00     0.018 A 
+BRANCH  37  40
+ATOM     40  C1  PET     1     106.102 114.766 113.274  1.00  0.00     0.176 C 
+ATOM     41  O2  PET     1     106.513 115.011 114.429  1.00  0.00    -0.646 OA
+BRANCH  40  42
+ATOM     42  O1  PET     1     105.964 115.858 112.287  1.00  0.00    -0.773 OA
+ATOM     43  H11 PET     1     106.553 116.602 112.428  1.00  0.00     0.167 HD
+ENDBRANCH  40  42
+ENDBRANCH  37  40
+ENDBRANCH  32  34
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  29  30
+ENDBRANCH  28  29
+ENDBRANCH  26  28
+ENDBRANCH   1  26
+TORSDOF 19
+ENDMDL
+MODEL 14
+REMARK VINA RESULT:      -8.3      6.896     13.520
+REMARK  19 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_2  and  C1_3 
+REMARK    2  A    between atoms: C1_3  and  C2_5 
+REMARK    3  A    between atoms: C7_10  and  C8_11 
+REMARK    4  A    between atoms: C8_11  and  O3_12 
+REMARK    5  A    between atoms: O3_12  and  C9_14 
+REMARK    6  A    between atoms: C9_14  and  C10_15 
+REMARK    7  A    between atoms: C10_15  and  O1_16 
+REMARK    8  A    between atoms: O1_16  and  C1_17 
+REMARK    9  A    between atoms: C1_17  and  C2_19 
+REMARK   10  A    between atoms: C7_24  and  C8_25 
+REMARK   11  A    between atoms: C8_25  and  O3_26 
+REMARK   12  A    between atoms: O3_26  and  C9_28 
+REMARK   13  A    between atoms: C9_28  and  C10_29 
+REMARK   14  A    between atoms: C10_29  and  O1_30 
+REMARK   15  A    between atoms: O1_30  and  C1_31 
+REMARK   16  A    between atoms: C1_31  and  C2_33 
+REMARK   17  A    between atoms: C7_38  and  C8_39 
+REMARK   18  A    between atoms: C8_39  and  O3_40 
+REMARK   19  A    between atoms: O3_40  and  C9_42 
+ROOT
+ATOM      1  C2  PET     2      90.578 107.823 111.645  1.00  0.00     0.039 A 
+ATOM      2  C3  PET     2      92.302 109.670 112.357  1.00  0.00     0.018 A 
+ATOM      3  C4  PET     2      91.167 109.210 111.470  1.00  0.00     0.018 A 
+ATOM      4  C5  PET     2      91.116 106.894 112.703  1.00  0.00     0.018 A 
+ATOM      5  C6  PET     2      92.250 107.355 113.588  1.00  0.00     0.018 A 
+ATOM      6  C7  PET     2      92.840 108.742 113.413  1.00  0.00     0.039 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C8  PET     2      94.051 109.185 114.384  1.00  0.00     0.293 C 
+ATOM      8  O4  PET     2      93.993 109.321 115.617  1.00  0.00    -0.259 OA
+BRANCH   7   9
+ATOM      9  O3  PET     2      95.219 109.408 113.608  1.00  0.00    -0.315 OA
+BRANCH   9  10
+ATOM     10  C9  PET     2      95.618 108.603 112.426  1.00  0.00     0.206 C 
+BRANCH  10  11
+ATOM     11  C10 PET     2      96.079 107.084 112.952  1.00  0.00     0.206 C 
+BRANCH  11  12
+ATOM     12  O1  PET     3      95.266 106.075 112.220  1.00  0.00    -0.315 OA
+BRANCH  12  13
+ATOM     13  C1  PET     3      95.061 106.093 110.811  1.00  0.00     0.293 C 
+ATOM     14  O2  PET     3      95.784 106.713 110.012  1.00  0.00    -0.259 OA
+BRANCH  13  15
+ATOM     15  C2  PET     3      93.767 105.204 110.436  1.00  0.00     0.039 A 
+ATOM     16  C4  PET     3      93.286 104.174 111.438  1.00  0.00     0.018 A 
+ATOM     17  C3  PET     3      92.082 103.317 111.126  1.00  0.00     0.018 A 
+ATOM     18  C7  PET     3      91.359 103.490 109.812  1.00  0.00     0.039 A 
+ATOM     19  C6  PET     3      91.840 104.521 108.810  1.00  0.00     0.018 A 
+ATOM     20  C5  PET     3      93.046 105.381 109.124  1.00  0.00     0.018 A 
+BRANCH  18  21
+ATOM     21  C8  PET     3      90.076 102.573 109.475  1.00  0.00     0.293 C 
+ATOM     22  O4  PET     3      89.966 101.361 109.743  1.00  0.00    -0.259 OA
+BRANCH  21  23
+ATOM     23  O3  PET     3      89.054 103.326 108.815  1.00  0.00    -0.318 OA
+BRANCH  23  24
+ATOM     24  C9  PET     3      87.756 102.692 108.387  1.00  0.00     0.174 C 
+ATOM     25  C10 PET     3      87.842 102.170 106.808  1.00  0.00     0.034 C 
+ENDBRANCH  23  24
+ENDBRANCH  21  23
+ENDBRANCH  18  21
+ENDBRANCH  13  15
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  26
+ATOM     26  C1  PET     2      89.371 107.362 110.678  1.00  0.00     0.293 C 
+ATOM     27  O2  PET     2      89.392 106.408 109.883  1.00  0.00    -0.259 OA
+BRANCH  26  28
+ATOM     28  O1  PET     2      88.251 108.214 110.871  1.00  0.00    -0.315 OA
+BRANCH  28  29
+ATOM     29  C10 PET     1      87.405 108.228 112.098  1.00  0.00     0.206 C 
+BRANCH  29  30
+ATOM     30  C9  PET     1      86.056 109.147 111.735  1.00  0.00     0.206 C 
+BRANCH  30  31
+ATOM     31  O3  PET     1      85.616 108.890 110.333  1.00  0.00    -0.315 OA
+BRANCH  31  32
+ATOM     32  C8  PET     1      85.061 107.637 109.923  1.00  0.00     0.293 C 
+ATOM     33  O4  PET     1      84.360 106.922 110.659  1.00  0.00    -0.259 OA
+BRANCH  32  34
+ATOM     34  C7  PET     1      85.474 107.309 108.397  1.00  0.00     0.039 A 
+ATOM     35  C3  PET     1      86.415 106.177 108.064  1.00  0.00     0.018 A 
+ATOM     36  C4  PET     1      86.780 105.900 106.618  1.00  0.00     0.019 A 
+ATOM     37  C2  PET     1      86.202 106.757 105.510  1.00  0.00     0.037 A 
+ATOM     38  C5  PET     1      85.257 107.889 105.850  1.00  0.00     0.019 A 
+ATOM     39  C6  PET     1      84.895 108.164 107.289  1.00  0.00     0.018 A 
+BRANCH  37  40
+ATOM     40  C1  PET     1      86.568 106.495 103.955  1.00  0.00     0.176 C 
+ATOM     41  O2  PET     1      86.913 105.385 103.493  1.00  0.00    -0.646 OA
+BRANCH  40  42
+ATOM     42  O1  PET     1      86.474 107.673 103.066  1.00  0.00    -0.773 OA
+ATOM     43  H11 PET     1      86.595 108.517 103.507  1.00  0.00     0.167 HD
+ENDBRANCH  40  42
+ENDBRANCH  37  40
+ENDBRANCH  32  34
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  29  30
+ENDBRANCH  28  29
+ENDBRANCH  26  28
+ENDBRANCH   1  26
+TORSDOF 19
+ENDMDL
+MODEL 15
+REMARK VINA RESULT:      -8.3     12.691     18.020
+REMARK  19 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_2  and  C1_3 
+REMARK    2  A    between atoms: C1_3  and  C2_5 
+REMARK    3  A    between atoms: C7_10  and  C8_11 
+REMARK    4  A    between atoms: C8_11  and  O3_12 
+REMARK    5  A    between atoms: O3_12  and  C9_14 
+REMARK    6  A    between atoms: C9_14  and  C10_15 
+REMARK    7  A    between atoms: C10_15  and  O1_16 
+REMARK    8  A    between atoms: O1_16  and  C1_17 
+REMARK    9  A    between atoms: C1_17  and  C2_19 
+REMARK   10  A    between atoms: C7_24  and  C8_25 
+REMARK   11  A    between atoms: C8_25  and  O3_26 
+REMARK   12  A    between atoms: O3_26  and  C9_28 
+REMARK   13  A    between atoms: C9_28  and  C10_29 
+REMARK   14  A    between atoms: C10_29  and  O1_30 
+REMARK   15  A    between atoms: O1_30  and  C1_31 
+REMARK   16  A    between atoms: C1_31  and  C2_33 
+REMARK   17  A    between atoms: C7_38  and  C8_39 
+REMARK   18  A    between atoms: C8_39  and  O3_40 
+REMARK   19  A    between atoms: O3_40  and  C9_42 
+ROOT
+ATOM      1  C2  PET     2      97.886  94.340 117.631  1.00  0.00     0.039 A 
+ATOM      2  C3  PET     2     100.274  93.346 118.081  1.00  0.00     0.018 A 
+ATOM      3  C4  PET     2      98.769  93.202 118.107  1.00  0.00     0.018 A 
+ATOM      4  C5  PET     2      98.500  95.621 117.128  1.00  0.00     0.018 A 
+ATOM      5  C6  PET     2     100.003  95.765 117.102  1.00  0.00     0.018 A 
+ATOM      6  C7  PET     2     100.886  94.627 117.578  1.00  0.00     0.039 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C8  PET     2     102.487  94.831 117.531  1.00  0.00     0.293 C 
+ATOM      8  O4  PET     2     103.332  94.175 118.162  1.00  0.00    -0.259 OA
+BRANCH   7   9
+ATOM      9  O3  PET     2     102.799  95.897 116.647  1.00  0.00    -0.315 OA
+BRANCH   9  10
+ATOM     10  C9  PET     2     103.488  95.743 115.342  1.00  0.00     0.206 C 
+BRANCH  10  11
+ATOM     11  C10 PET     2     102.862  96.869 114.276  1.00  0.00     0.206 C 
+BRANCH  11  12
+ATOM     12  O1  PET     3     101.942  96.162 113.345  1.00  0.00    -0.315 OA
+BRANCH  12  13
+ATOM     13  C1  PET     3     100.527  96.319 113.358  1.00  0.00     0.293 C 
+ATOM     14  O2  PET     3      99.946  97.400 113.164  1.00  0.00    -0.259 OA
+BRANCH  13  15
+ATOM     15  C2  PET     3      99.823  94.899 113.665  1.00  0.00     0.039 A 
+ATOM     16  C4  PET     3      98.327  94.775 113.452  1.00  0.00     0.018 A 
+ATOM     17  C3  PET     3      97.627  93.467 113.731  1.00  0.00     0.018 A 
+ATOM     18  C7  PET     3      98.422  92.281 114.223  1.00  0.00     0.039 A 
+ATOM     19  C6  PET     3      99.918  92.404 114.434  1.00  0.00     0.018 A 
+ATOM     20  C5  PET     3     100.621  93.716 114.153  1.00  0.00     0.018 A 
+BRANCH  18  21
+ATOM     21  C8  PET     3      97.676  90.883 114.525  1.00  0.00     0.293 C 
+ATOM     22  O4  PET     3      97.326  90.483 115.652  1.00  0.00    -0.259 OA
+BRANCH  21  23
+ATOM     23  O3  PET     3      97.458  90.136 113.325  1.00  0.00    -0.318 OA
+BRANCH  23  24
+ATOM     24  C9  PET     3      96.073  89.751 112.873  1.00  0.00     0.174 C 
+ATOM     25  C10 PET     3      95.009  91.016 113.079  1.00  0.00     0.034 C 
+ENDBRANCH  23  24
+ENDBRANCH  21  23
+ENDBRANCH  18  21
+ENDBRANCH  13  15
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  26
+ATOM     26  C1  PET     2      96.284  94.154 117.678  1.00  0.00     0.293 C 
+ATOM     27  O2  PET     2      95.506  94.694 118.483  1.00  0.00    -0.259 OA
+BRANCH  26  28
+ATOM     28  O1  PET     2      95.874  93.272 116.643  1.00  0.00    -0.315 OA
+BRANCH  28  29
+ATOM     29  C10 PET     1      94.729  93.527 115.723  1.00  0.00     0.206 C 
+BRANCH  29  30
+ATOM     30  C9  PET     1      93.381  92.851 116.445  1.00  0.00     0.206 C 
+BRANCH  30  31
+ATOM     31  O3  PET     1      92.167  93.104 115.615  1.00  0.00    -0.315 OA
+BRANCH  31  32
+ATOM     32  C8  PET     1      91.688  94.423 115.341  1.00  0.00     0.293 C 
+ATOM     33  O4  PET     1      91.523  95.290 116.217  1.00  0.00    -0.259 OA
+BRANCH  32  34
+ATOM     34  C7  PET     1      91.408  94.606 113.762  1.00  0.00     0.039 A 
+ATOM     35  C3  PET     1      90.277  93.880 113.076  1.00  0.00     0.018 A 
+ATOM     36  C4  PET     1      90.046  94.076 111.590  1.00  0.00     0.019 A 
+ATOM     37  C2  PET     1      90.948  94.999 110.795  1.00  0.00     0.037 A 
+ATOM     38  C5  PET     1      92.079  95.726 111.489  1.00  0.00     0.019 A 
+ATOM     39  C6  PET     1      92.309  95.530 112.968  1.00  0.00     0.018 A 
+BRANCH  37  40
+ATOM     40  C1  PET     1      90.736  95.234 109.207  1.00  0.00     0.176 C 
+ATOM     41  O2  PET     1      90.966  96.315 108.621  1.00  0.00    -0.646 OA
+BRANCH  40  42
+ATOM     42  O1  PET     1      90.239  94.068 108.447  1.00  0.00    -0.773 OA
+ATOM     43  H11 PET     1      90.907  93.411 108.239  1.00  0.00     0.167 HD
+ENDBRANCH  40  42
+ENDBRANCH  37  40
+ENDBRANCH  32  34
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  29  30
+ENDBRANCH  28  29
+ENDBRANCH  26  28
+ENDBRANCH   1  26
+TORSDOF 19
+ENDMDL
